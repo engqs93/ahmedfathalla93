@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة تكلفة البناء في الخليج | Gulf Construction Cost Estimator — QS.Oman</title>
+<meta name="description" content="احسب تكلفة البناء التقديرية في عُمان والإمارات حسب نوع المبنى والمساحة ومستوى التشطيب. Estimate construction cost in Oman and the UAE by building type, area and finish level.">
+<link rel="canonical" href="https://engqs93.github.io/ahmedfathalla93/estimator/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMzIwMzkiLz48dGV4dCB4PSIzMiIgeT0iNDQiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2U5YTYzZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QUY8L3RleHQ+PC9zdmc+" />
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://engqs93.github.io/ahmedfathalla93/estimator/">
+<meta property="og:title" content="حاسبة تكلفة البناء في الخليج | Gulf Construction Cost Estimator — QS.Oman">
+<meta property="og:description" content="احسب تكلفة البناء التقديرية في عُمان والإمارات حسب نوع المبنى والمساحة ومستوى التشطيب. Estimate construction cost in Oman and the UAE by building type, area and finish level.">
+<meta property="og:image" content="https://engqs93.github.io/ahmedfathalla93/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="حاسبة تكلفة البناء في الخليج | Gulf Construction Cost Estimator — QS.Oman">
+<meta name="twitter:image" content="https://engqs93.github.io/ahmedfathalla93/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6fa,#08111e);--card:light-dark(#ffffff,#0f1d31);--ink:light-dark(#0d1b2e,#eef3f9);--mute:light-dark(#53647a,#9fb0c6);--line:light-dark(#dbe3ee,#1f3452);--soft:light-dark(#eef3f9,#132640);--navy:#0d2847;--navy2:#143a66;--or:#f47b20;--or2:#ffb070;--sel:light-dark(#fff4ea,#2a1f15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Cairo,"Segoe UI",Tahoma,Arial,sans-serif;overflow-x:clip}
+.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+
+/* hero */
+.hero{background:linear-gradient(180deg,#0a1f3a 0%,#123865 62%,#1d4a7d 100%);color:#fff;position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;position:relative;z-index:2}
+.logo{font-weight:900;font-size:24px;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:9px;background:var(--or);display:grid;place-items:center;font-style:normal;color:#0d2847;font-size:16px}
+.logo b{color:var(--or)}
+.lang{display:flex;background:#ffffff1a;border-radius:999px;padding:4px}
+.lang button{border:0;background:none;color:#fff;padding:6px 16px;min-height:40px;border-radius:999px;cursor:pointer;font-weight:700}
+.lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.htext{position:relative;z-index:2;padding-top:clamp(10px,3vw,36px);max-width:720px}
+h1{font-size:clamp(34px,5.4vw,54px);line-height:1.05;margin:0 0 12px;font-weight:900}
+.htext p{margin:0;color:#cfdced;font-size:18px;max-width:58ch}
+.sky{display:block;width:100%;height:clamp(150px,22vw,260px);margin-top:-20px}
+
+/* layout */
+main{margin-top:-70px;position:relative;z-index:3}
+.app{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:20px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,2.6vw,30px);box-shadow:0 20px 50px #0b1d3626}
+.step{padding-block:18px;border-top:1px solid var(--line)}
+.step:first-child{border-top:0;padding-top:0}
+.sh{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:18px;font-weight:800}
+.sh span{width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:14px;flex:none}
+:root[data-theme=dark] .sh span{background:var(--or);color:#1a0e04}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .sh span{background:var(--or);color:#1a0e04}}
+
+.opts{display:grid;gap:10px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opt{border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:12px 14px;text-align:start;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--or2)}
+.opt[aria-pressed=true]{border-color:var(--or);background:var(--sel);box-shadow:0 0 0 1px var(--or) inset}
+.opt b{display:block;font-size:16px;line-height:1.25}
+.opt small{display:block;color:var(--mute);font-size:13px;line-height:1.3}
+.flag{width:36px;height:24px;border-radius:4px;flex:none;overflow:hidden;box-shadow:0 0 0 1px #0002}
+
+.cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:10px;scrollbar-width:thin}
+.cats button{flex:none;border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:6px 14px;min-height:40px;cursor:pointer;font-weight:700;font-size:14px}
+.cats button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+.tile{border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:14px 10px 12px;cursor:pointer;display:grid;justify-items:center;gap:6px;text-align:center;position:relative;min-height:112px}
+.tile:hover{border-color:var(--or2)}
+.tile[aria-pressed=true]{border-color:var(--or);background:var(--sel);box-shadow:0 0 0 1px var(--or) inset}
+.tile svg{width:38px;height:38px;stroke:var(--navy2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+:root[data-theme=dark] .tile svg{stroke:#8fb6e6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tile svg{stroke:#8fb6e6}}
+.tile[aria-pressed=true] svg{stroke:var(--or)}
+.tile b{font-size:14px;line-height:1.25}
+.tile.soon{opacity:.62}
+.badge{position:absolute;top:6px;inset-inline-end:6px;font-size:11px;font-weight:800;background:var(--soft);color:var(--mute);border-radius:999px;padding:1px 8px}
+
+.lvl .opt{flex-direction:column;align-items:flex-start;gap:2px}
+.lvl .opt .r{font-weight:800;color:var(--or);font-size:15px}
+.lvl.off{opacity:.45;pointer-events:none}
+
+.area{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+.num{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.num input{border:0;background:none;color:var(--ink);font:800 22px Cairo,sans-serif;width:100%;padding:8px 12px;min-height:52px}
+.num input:focus{outline:none}.num:focus-within{border-color:var(--or)}
+.unit{display:flex;border-inline-start:1.5px solid var(--line)}
+.unit button{border:0;background:none;padding:0 14px;min-height:52px;cursor:pointer;font-weight:800;color:var(--mute)}
+.unit button[aria-pressed=true]{background:var(--navy);color:#fff}
+input[type=range]{width:100%;accent-color:var(--or);height:44px;margin:4px 0 0}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.presets button{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:4px 12px;min-height:36px;cursor:pointer;font-size:14px;font-weight:700}
+
+/* result */
+.res{position:sticky;top:16px;background:linear-gradient(165deg,#123865,#0a1f3a);color:#fff;border-radius:20px;padding:clamp(20px,2.6vw,30px);box-shadow:0 24px 60px #0b1d3655;overflow:hidden}
+.res .lb{color:#aec3dc;font-size:15px;margin:0}
+.res .sel{font-weight:800;font-size:17px;margin:2px 0 16px;color:#fff}
+.big{font-size:clamp(30px,3.6vw,42px);font-weight:900;line-height:1.1;margin:0}
+.big em{font-style:normal;color:var(--or2);font-size:.55em;display:block;font-weight:700;margin:2px 0}
+.meter{position:relative;height:12px;border-radius:6px;background:#ffffff1f;margin:22px 0 8px}
+.meter i{position:absolute;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,var(--or2),var(--or))}
+.meter u{position:absolute;top:-6px;width:4px;height:24px;border-radius:2px;background:#fff;transform:translateX(-50%)}
+[dir=rtl] .meter u{transform:translateX(50%)}
+.mk{display:flex;justify-content:space-between;font-size:13px;color:#aec3dc}
+.typ{background:#ffffff14;border-radius:14px;padding:12px 14px;margin:16px 0;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.typ b{font-size:22px;color:#fff}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.kv div{border-top:1px solid #ffffff26;padding-top:8px}
+.kv dt{font-size:13px;color:#aec3dc}.kv dd{margin:0;font-weight:800}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:14px;background:var(--or);color:#1a0e04;font-weight:900;text-decoration:none;margin-top:18px;padding:10px 16px;text-align:center}
+.note{font-size:13px;color:#9fb4cd;margin:12px 0 0}
+.soonbox{display:none}
+.res.is-soon .calc{display:none}.res.is-soon .soonbox{display:block}
+.soonbox h3{font-size:26px;line-height:1.15;margin:4px 0 8px}
+.soonbox p{color:#cfdced;margin:0}
+
+/* compare */
+.sec{padding-block:clamp(36px,5vw,64px)}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.1;margin:0 0 6px;font-weight:900}
+.sub{color:var(--mute);margin:0 0 22px;max-width:70ch}
+.bars{display:grid;gap:14px}
+.br{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:14px;align-items:center}
+.br .n{font-weight:800}
+.br .n small{display:block;color:var(--mute);font-weight:600;font-size:13px}
+.tr{position:relative;height:44px;background:var(--soft);border-radius:10px}
+.fl{position:absolute;top:0;bottom:0;border-radius:10px;background:var(--navy2);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;white-space:nowrap;padding-inline:8px;min-width:96px}
+.br.on .fl{background:var(--or);color:#1a0e04}
+.cov{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.cov div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cov span{font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.cov .y{background:var(--navy);color:#fff}.cov .s{border:1px solid var(--or);color:var(--or)}
+footer{background:var(--navy);color:#b9cbe0;padding-block:28px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer p{margin:0;max-width:72ch;font-size:15px}
+footer .cta{margin:0}
+
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.res{position:static}}
+@media(max-width:520px){.c3{grid-template-columns:minmax(0,1fr)}.lvl .opt{flex-direction:row;justify-content:space-between;align-items:center}.br{grid-template-columns:minmax(0,1fr);gap:6px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.area{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.fl,.meter i,.meter u{transition:all .35s ease}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="wrap pad">
+    <div class="top">
+      <div class="logo"><i>QS</i><span>QS<b>.</b>Oman</span></div>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="l-en" aria-pressed="true">English</button>
+        <button type="button" id="l-ar" aria-pressed="false">عربي</button>
+      </div>
+    </div>
+    <div class="htext">
+      <h1 data-i="title">What will your building cost?</h1>
+      <p data-i="lead">Get a budget range in seconds for building in Oman and the UAE, based on QS.Oman rates.</p>
+    </div>
+  </div>
+  <svg class="sky" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb070"/><stop offset="1" stop-color="#f47b20"/></linearGradient></defs>
+    <circle cx="1080" cy="120" r="70" fill="url(#sun)" opacity=".95"/>
+    <g fill="#2a5a90" opacity=".55"><rect x="120" y="70" width="60" height="190"/><rect x="190" y="110" width="44" height="150"/><rect x="880" y="40" width="54" height="220"/><rect x="944" y="90" width="40" height="170"/><rect x="1240" y="80" width="64" height="180"/><path d="M1320 260V60l20-30 20 30v200z"/><rect x="600" y="100" width="50" height="160"/></g>
+    <g fill="#163f6e"><rect x="40" y="150" width="140" height="110"/><rect x="60" y="120" width="70" height="30"/><rect x="300" y="60" width="70" height="200"/><rect x="380" y="120" width="50" height="140"/><path d="M500 260v-70h160v70z"/><path d="M520 190a60 60 0 0 1 120 0z"/><rect x="676" y="90" width="16" height="170"/><path d="M672 92l12-30 12 30z"/><rect x="760" y="140" width="150" height="120"/><rect x="790" y="110" width="80" height="30"/><rect x="1010" y="70" width="80" height="190"/><rect x="1100" y="130" width="70" height="130"/><rect x="1180" y="160" width="160" height="100"/><rect x="1360" y="110" width="80" height="150"/></g>
+    <g fill="#ffd2a8" opacity=".7"><rect x="315" y="80" width="10" height="8"/><rect x="345" y="80" width="10" height="8"/><rect x="315" y="110" width="10" height="8"/><rect x="345" y="140" width="10" height="8"/><rect x="1025" y="90" width="10" height="8"/><rect x="1055" y="120" width="10" height="8"/><rect x="1025" y="150" width="10" height="8"/><rect x="80" y="180" width="18" height="12"/><rect x="120" y="180" width="18" height="12"/><rect x="800" y="170" width="18" height="12"/><rect x="850" y="170" width="18" height="12"/><rect x="1210" y="190" width="18" height="12"/><rect x="1260" y="190" width="18" height="12"/></g>
+    <rect x="0" y="246" width="1440" height="14" fill="#0d2847"/>
+  </svg>
+</section>
+
+<main class="pad"><div class="wrap app">
+  <div class="panel">
+    <div class="step">
+      <p class="sh"><span>1</span><span data-i="s1" style="all:unset">Where are you building?</span></p>
+      <div class="opts c2" id="country">
+        <button type="button" class="opt" data-v="OM" aria-pressed="true"><svg class="flag" viewBox="0 0 36 24"><rect width="36" height="24" fill="#fff"/><rect y="16" width="36" height="8" fill="#008000"/><rect y="8" width="36" height="8" fill="#db161b"/><rect width="10" height="24" fill="#db161b"/></svg><span><b data-i="om">Oman</b><small>OMR</small></span></button>
+        <button type="button" class="opt" data-v="AE" aria-pressed="false"><svg class="flag" viewBox="0 0 36 24"><rect width="36" height="8" fill="#00732f"/><rect y="8" width="36" height="8" fill="#fff"/><rect y="16" width="36" height="8" fill="#000"/><rect width="10" height="24" fill="#ff0000"/></svg><span><b data-i="ae">UAE</b><small>AED</small></span></button>
+      </div>
+    </div>
+    <div class="step">
+      <p class="sh"><span>2</span><span data-i="s2" style="all:unset">What are you building?</span></p>
+      <div class="cats" id="cats" role="group"></div>
+      <div class="tiles" id="tiles" role="group"></div>
+    </div>
+    <div class="step">
+      <p class="sh"><span>3</span><span data-i="s3" style="all:unset">What should the price cover?</span></p>
+      <div class="opts c2" id="scope">
+        <button type="button" class="opt" data-v="str" aria-pressed="false"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18M5 21V9M12 21V9M19 21V9M4 9h16M5 9V4M19 9V4M4 4h16"/></svg><span><b data-i="str">Structure only</b><small data-i="strS">Grey frame, ready for finishing</small></span></button>
+        <button type="button" class="opt" data-v="fin" aria-pressed="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18M5 21V5h14v16M9 21v-5h6v5M8 9h3M13 9h3M8 12h3M13 12h3"/></svg><span><b data-i="fin">Structure and finishing</b><small data-i="finS">Complete building, ready to use</small></span></button>
+      </div>
+    </div>
+    <div class="step" id="lvlStep">
+      <p class="sh"><span>4</span><span data-i="s4" style="all:unset">Choose the finish level</span></p>
+      <div class="opts c3 lvl" id="lvl"></div>
+    </div>
+    <div class="step">
+      <p class="sh"><span id="n5">5</span><span data-i="s5" style="all:unset">How big is it?</span></p>
+      <div class="area">
+        <div class="num">
+          <input id="area" type="number" inputmode="decimal" min="1" step="1" value="450" aria-label="Built-up area">
+          <div class="unit" role="group" id="unit"><button type="button" data-v="m2" aria-pressed="true">m²</button><button type="button" data-v="ft2" aria-pressed="false">ft²</button></div>
+        </div>
+      </div>
+      <input type="range" id="slide" min="50" max="5000" step="10" value="450" aria-label="Built-up area slider">
+      <div class="presets" id="presets"></div>
+    </div>
+  </div>
+
+  <aside class="res" id="res" aria-live="polite">
+    <div class="calc">
+      <p class="lb" data-i="est">Estimated cost</p>
+      <p class="sel" id="sel"></p>
+      <p class="big" id="lo"></p>
+      <p class="big" id="hi"></p>
+      <div class="meter"><i id="mi"></i><u id="mu"></u></div>
+      <div class="mk"><span data-i="low">Low</span><span data-i="high">High</span></div>
+      <div class="typ"><span data-i="typical">Typical budget</span><b id="mid"></b></div>
+      <dl class="kv">
+        <div><dt data-i="rate">Rate</dt><dd id="rate"></dd></div>
+        <div><dt data-i="areaL">Area</dt><dd id="areaOut"></dd></div>
+      </dl>
+    </div>
+    <div class="soonbox">
+      <p class="lb" id="soonSel"></p>
+      <h3 data-i="soonH">Rates coming soon</h3>
+      <p data-i="soonP">We are still preparing our rates for this building type. Send us your drawings and we will prepare a priced estimate for you.</p>
+    </div>
+    <a class="cta" href="https://www.instagram.com/qs.oman/" data-i="ask">Get a priced BOQ from QS.Oman</a>
+    <p class="note" data-i="excl">Budget estimate only. Excludes land, design fees, permits, utility connections and external works.</p>
+  </aside>
+</div></main>
+
+<section class="sec pad"><div class="wrap">
+  <h2 id="cmpH"></h2>
+  <p class="sub" id="cmpS"></p>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<section class="sec pad" style="padding-top:0"><div class="wrap">
+  <h2 data-i="covH">Building types</h2>
+  <p class="sub" data-i="covS">The same rates cover Oman and the UAE. We are adding the remaining types.</p>
+  <div class="cov" id="cov"></div>
+</div></section>
+
+<footer class="pad"><div class="wrap">
+  <p data-i="foot">QS.Oman · Quantity surveying and cost estimation in Oman and the UAE. Estimates on this page are for early budgeting; a priced BOQ gives a tender-ready figure.</p>
+  <a class="cta" href="https://www.instagram.com/qs.oman/">@qs.oman</a>
+  <a class="cta" href="../" style="margin-inline-start:8px">م. أحمد فتح الله · Eng. Ahmed Fathalla</a>
+</div></footer>
+
+<script>
+{
+const S={
+en:{title:"What will your building cost?",lead:"Get a budget range in seconds for building in Oman and the UAE, based on QS.Oman rates.",s1:"Where are you building?",s2:"What are you building?",s3:"What should the price cover?",s4:"Choose the finish level",s5:"How big is it?",om:"Oman",ae:"UAE",str:"Structure only",strS:"Grey frame, ready for finishing",fin:"Structure and finishing",finS:"Complete building, ready to use",eco:"Economy",std:"Standard",lux:"Luxury",est:"Estimated cost",low:"Low",high:"High",typical:"Typical budget",rate:"Rate",areaL:"Area",soonH:"Rates coming soon",soonP:"We are still preparing our rates for this building type. Send us your drawings and we will prepare a priced estimate for you.",ask:"Get a priced BOQ from QS.Oman",excl:"Budget estimate only. Excludes land, design fees, permits, utility connections and external works.",covH:"Building types",covS:"The same rates cover Oman and the UAE. We are adding the remaining types.",foot:"QS.Oman · Quantity surveying and cost estimation in Oman and the UAE. Estimates on this page are for early budgeting; a priced BOQ gives a tender-ready figure.",all:"All",soon:"Soon",live:"Available",from:"from",to:"to",cmpH:"How the rate changes with scope",cmpS:"Rate per {u} in {c} for {t}. Your choice is highlighted.",per:"per"},
+ar:{title:"كم ستكلّف بنايتك؟",lead:"احصل على نطاق ميزانية خلال ثوانٍ للبناء في عُمان والإمارات، بناءً على أسعار QS.Oman.",s1:"أين ستبني؟",s2:"ماذا ستبني؟",s3:"ماذا يشمل السعر؟",s4:"اختر مستوى التشطيب",s5:"ما المساحة؟",om:"عُمان",ae:"الإمارات",str:"هيكل فقط",strS:"هيكل أسود جاهز للتشطيب",fin:"هيكل وتشطيب",finS:"مبنى كامل جاهز للاستخدام",eco:"اقتصادي",std:"متوسط",lux:"فاخر",est:"التكلفة التقديرية",low:"الأدنى",high:"الأعلى",typical:"الميزانية المتوقعة",rate:"السعر",areaL:"المساحة",soonH:"الأسعار قريبًا",soonP:"ما زلنا نجهّز أسعار هذا النوع من المباني. أرسل لنا المخططات وسنعدّ لك تقديرًا مسعّرًا.",ask:"اطلب جدول كميات مسعّرًا من QS.Oman",excl:"تقدير للميزانية فقط. لا يشمل الأرض وأتعاب التصميم والتصاريح وتوصيلات الخدمات والأعمال الخارجية.",covH:"أنواع المباني",covS:"نفس الأسعار تغطي عُمان والإمارات. نضيف بقية الأنواع تباعًا.",foot:"QS.Oman · حساب الكميات وتقدير التكاليف في عُمان والإمارات. التقديرات في هذه الصفحة للميزانية المبدئية، وجدول الكميات المسعّر يعطي رقمًا جاهزًا للمناقصة.",all:"الكل",soon:"قريبًا",live:"متاح",from:"من",to:"إلى",cmpH:"كيف يتغير السعر حسب نطاق العمل",cmpS:"السعر لكل {u} بـ{c} لـ{t}. اختيارك مظلّل.",per:"لكل"}};
+
+const CAT={vil:["Villas","فلل"],res:["Residential","سكني"],com:["Commercial","تجاري"],ind:["Industrial","صناعي"],gov:["Government and public","حكومي وعام"],rel:["Religious","ديني"],fit:["Fit-out","تشطيبات داخلية"]};
+
+const IC={
+villa:"M3 21h18M5 21V11h8v10M13 21V7h6v14M8 15h2M16 11h1M16 15h1",
+twin:"M2 21h20M4 21V9h8v12M12 21V9h8v12M4 9l4-3 4 3 4-3 4 3M7 14h2M15 14h2",
+apt:"M3 21h18M6 21V5h12v16M9 8h2M13 8h2M9 12h2M13 12h2M9 16h2M13 16h2",
+tower:"M3 21h18M9 21V3h6v18M5 21v-8h4M15 21V9h4v12M11 7h2M11 11h2M11 15h2",
+mixed:"M3 21h18M5 21V5h14v16M5 15h14M8 18h3v3M14 18h2M8 8h2M14 8h2M8 11h2M14 11h2",
+office:"M3 21h18M5 21V3h10v18M15 9h4v12M8 7h4M8 11h4M8 15h4",
+show:"M3 21h18M4 21V10l2-5h12l2 5v11M4 10h16M7 21v-7h10v7",
+mall:"M2 21h20M3 21V11h18v10M6 11V7h12v4M9 21v-5h6v5M12 7V4",
+hotel:"M3 21h18M5 21V4h14v17M9 21v-4h6v4M8 8h2M14 8h2M8 12h2M14 12h2",
+ware:"M2 21h20M3 21V9l9-5 9 5v12M7 21v-8h10v8M7 16h10",
+fact:"M2 21h20M3 21V11l5 3v-3l5 3v-3l5 3V4h3v17M7 18h2M12 18h2",
+camp:"M2 21h20M3 21V8h18v13M3 13h18M7 10h2M11 10h2M15 10h2M7 16h2M11 16h2M15 16h2",
+gov:"M3 21h18M4 10h16M12 3l8 5H4zM6 10v8M10 10v8M14 10v8M18 10v8M4 18h16",
+school:"M2 21h20M4 21V11l8-5 8 5v10M10 21v-5h4v5M12 6V2h3",
+hosp:"M3 21h18M5 21V5h14v16M12 8v6M9 11h6M10 21v-3h4v3",
+mosque:"M2 21h20M4 21v-7h10v7M4 14a5 5 0 0 1 10 0M9 6v3M18 21V9M17 9l1-3 1 3M7.5 21v-3a1.5 1.5 0 0 1 3 0v3",
+ofit:"M3 11h12M5 11v9M13 11v9M17 20v-5h4M17 15V8M16 20h6",
+sfit:"M3 9l2-5h14l2 5zM3 9v2a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0V9M5 13v8h14v-8M10 21v-4h4v4"
+};
+
+// QS.Oman Rate input tab. Each level: [Oman low, Oman high, UAE low, UAE high] per m².
+// str = structure only; eco/std/lux = complete structure and finishing.
+const T=[
+{id:"villa",c:"vil",i:"villa",n:["Standalone villa","فيلا مستقلة"],r:{str:[115,125,1300,1600],eco:[150,160,1700,1900],std:[170,190,2000,2200],lux:[200,240,2300,3000]}},
+{id:"twin",c:"vil",i:"twin",n:["Twin villa or townhouse","فيلا توين أو تاون هاوس"],r:{str:[110,120,1250,1450],eco:[145,155,1650,1800],std:[160,175,1900,2000],lux:[190,220,2200,2500]}},
+{id:"apt",c:"res",i:"apt",n:["Apartment building, up to G+4","عمارة سكنية حتى أرضي + 4"],r:{str:[110,120,1300,1600],eco:[140,150,1600,1800],std:[160,170,1900,2000],lux:[180,200,2200,2500]}},
+{id:"tower",c:"res",i:"tower",n:["Residential tower, above G+4","برج سكني أعلى من أرضي + 4"],r:{str:[120,140,1400,1600],eco:[160,170,1900,2000],std:[170,190,2000,2200],lux:[200,230,2400,2600]}},
+{id:"mixed",c:"res",i:"mixed",n:["Mixed-use, shops and flats","مبنى تجاري سكني"],r:{str:[120,140,1400,1600],eco:[160,170,1900,2000],std:[170,190,2000,2200],lux:[200,230,2400,2600]}},
+{id:"office",c:"com",i:"office",n:["Office building","مبنى مكاتب"],r:{str:[120,140,1400,1600],eco:[160,170,1900,2000],std:[170,190,2000,2200],lux:[200,230,2400,2600]}},
+{id:"show",c:"com",i:"show",n:["Showroom and shops","معرض ومحلات تجارية"],r:{str:[120,140,1400,1600],eco:[160,170,1900,2000],std:[170,190,2000,2200],lux:[200,230,2400,2600]}},
+{id:"mall",c:"com",i:"mall",n:["Shopping mall","مركز تسوق"],r:{str:[120,140,1400,1600],eco:[160,170,1900,2000],std:[170,190,2000,2200],lux:[200,230,2400,2600]}},
+{id:"hotel",c:"com",i:"hotel",n:["Hotel","فندق"],r:{str:[140,150,1600,1800],eco:[190,200,2000,2200],std:[200,210,2200,2500],lux:[220,260,2600,2800]}},
+{id:"ware",c:"ind",i:"ware",n:["Warehouse","مستودع"]},
+{id:"fact",c:"ind",i:"fact",n:["Factory or workshop","مصنع أو ورشة"]},
+{id:"camp",c:"ind",i:"camp",n:["Labour accommodation","سكن عمال"]},
+{id:"gov",c:"gov",i:"gov",n:["Government building","مبنى حكومي"]},
+{id:"school",c:"gov",i:"school",n:["School","مدرسة"]},
+{id:"hosp",c:"gov",i:"hosp",n:["Hospital or clinic","مستشفى أو عيادة"]},
+{id:"mosque",c:"rel",i:"mosque",n:["Mosque","مسجد"],r:{str:[130,140,1600,1800],eco:[180,200,2100,2200],std:[200,230,2200,2500],lux:[250,300,2800,3500]}},
+{id:"ofit",c:"fit",i:"ofit",n:["Office fit-out","تشطيب مكاتب"]},
+{id:"sfit",c:"fit",i:"sfit",n:["Shop and restaurant fit-out","تشطيب محلات ومطاعم"]}
+];
+const CUR={OM:["OMR","ر.ع."],AE:["AED","د.إ"]};
+const FT=10.7639;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+let st={lang:"en",c:"OM",t:"villa",cat:"all",scope:"fin",lvl:"std",area:450,unit:"m2"};
+try{Object.assign(st,JSON.parse(localStorage.getItem("qsEst2")||"{}"))}catch(e){}
+if(!T.some(t=>t.id===st.t))st.t="villa";
+const L=()=>st.lang==="ar"?1:0;
+const tx=k=>S[st.lang][k];
+const nf=(v,d=0)=>new Intl.NumberFormat("en-US",{maximumFractionDigits:d,minimumFractionDigits:0}).format(v);
+const cur=()=>CUR[st.c][L()];
+const money=v=>L()?nf(v)+" "+cur():cur()+" "+nf(v);
+const rnd=v=>{const s=st.c==="OM"?(v<20000?100:v<200000?500:5000):(v<200000?1000:v<2000000?5000:50000);return Math.round(v/s)*s};
+const rate=(t,k)=>{const a=t.r[k];return st.c==="OM"?[a[0],a[1]]:[a[2],a[3]]};
+const uLbl=()=>st.unit==="m2"?"m²":"ft²";
+const perU=v=>st.unit==="m2"?v:v/FT;
+const dp=()=>st.unit==="ft2"&&st.c==="OM"?1:0;
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+IC[k]+'"/></svg>';
+const key=()=>st.scope==="str"?"str":st.lvl;
+
+function cats(){
+  const ks=["all",...Object.keys(CAT)];
+  $("cats").innerHTML=ks.map(k=>'<button type="button" data-v="'+k+'" aria-pressed="'+(st.cat===k)+'">'+esc(k==="all"?tx("all"):CAT[k][L()])+'</button>').join("");
+}
+function tiles(){
+  const list=T.filter(t=>st.cat==="all"||t.c===st.cat);
+  $("tiles").innerHTML=list.map(t=>'<button type="button" class="tile'+(t.r?"":" soon")+'" data-v="'+t.id+'" aria-pressed="'+(st.t===t.id)+'">'+(t.r?"":'<span class="badge">'+esc(tx("soon"))+'</span>')+icon(t.i)+'<b>'+esc(t.n[L()])+'</b></button>').join("");
+}
+function lvls(t){
+  $("lvl").innerHTML=["eco","std","lux"].map(k=>{let r="";if(t.r){const[a,b]=rate(t,k);r=nf(perU(a),dp())+"–"+nf(perU(b),dp())+" "+cur()+" / "+uLbl()}return'<button type="button" class="opt" data-v="'+k+'" aria-pressed="'+(st.lvl===k)+'"><b>'+esc(tx(k))+'</b><span class="r">'+esc(r)+'</span></button>'}).join("");
+}
+function presets(){
+  const v=st.unit==="m2"?[250,450,800,1500,3000]:[2500,5000,8000,15000,30000];
+  $("presets").innerHTML=v.map(x=>'<button type="button" data-v="'+x+'">'+nf(x)+" "+uLbl()+'</button>').join("");
+  const s=$("slide");s.min=st.unit==="m2"?50:500;s.max=st.unit==="m2"?5000:54000;s.step=st.unit==="m2"?10:100;s.value=Math.min(+s.max,+st.area||0);
+}
+
+function render(){
+  try{localStorage.setItem("qsEst2",JSON.stringify(st))}catch(e){}
+  const t=T.find(x=>x.id===st.t);
+  for(const b of $("country").children)b.setAttribute("aria-pressed",b.dataset.v===st.c);
+  for(const b of $("scope").children)b.setAttribute("aria-pressed",b.dataset.v===st.scope);
+  for(const b of $("unit").children)b.setAttribute("aria-pressed",b.dataset.v===st.unit);
+  for(const b of $("tiles").children)b.setAttribute("aria-pressed",b.dataset.v===st.t);
+  lvls(t);
+  $("lvl").classList.toggle("off",st.scope==="str");
+  $("lvlStep").hidden=st.scope==="str";
+  $("n5").textContent=st.scope==="str"?"4":"5";
+  const desc=t.n[L()]+" · "+(st.scope==="str"?tx("str"):tx("fin")+", "+tx(st.lvl))+" · "+(st.c==="OM"?tx("om"):tx("ae"));
+  $("res").classList.toggle("is-soon",!t.r);
+  $("soonSel").textContent=t.n[L()];
+  if(t.r){
+    const[a,b]=rate(t,key()),m2=Math.max(0,+st.area||0)/(st.unit==="m2"?1:FT);
+    const lo=rnd(a*m2),hi=rnd(b*m2),mid=rnd((a+b)/2*m2);
+    $("sel").textContent=desc;
+    $("lo").innerHTML='<em>'+esc(tx("from"))+'</em>'+esc(money(lo));
+    $("hi").innerHTML='<em>'+esc(tx("to"))+'</em>'+esc(money(hi));
+    $("mid").textContent=money(mid);
+    $("rate").textContent=nf(perU(a),dp())+"–"+nf(perU(b),dp())+" "+cur()+" / "+uLbl();
+    $("areaOut").textContent=nf(+st.area||0)+" "+uLbl();
+    // meter on the scale from structure low to luxury high
+    const mn=rate(t,"str")[0],mx=rate(t,"lux")[1],side=L()?"right":"left";
+    const p=v=>(v-mn)/(mx-mn)*100;
+    $("mi").style.cssText=side+":"+p(a)+"%;width:"+Math.max(3,p(b)-p(a))+"%";
+    $("mu").style.cssText=side+":"+p((a+b)/2)+"%";
+  }
+  bars(t);
+}
+
+function bars(t){
+  $("cmpH").textContent=tx("cmpH");
+  if(!t.r){$("bars").innerHTML="";$("cmpS").textContent=tx("soonP");return}
+  $("cmpS").textContent=tx("cmpS").replace("{u}",uLbl()).replace("{c}",cur()).replace("{t}",t.n[L()]);
+  const rows=["str","eco","std","lux"],mx=rate(t,"lux")[1]*1.04,side=L()?"right":"left";
+  $("bars").innerHTML=rows.map(k=>{const[a,b]=rate(t,k);return'<div class="br'+(key()===k?" on":"")+'"><div class="n">'+esc(k==="str"?tx("str"):tx(k))+'<small>'+esc(k==="str"?tx("strS"):tx("fin"))+'</small></div><div class="tr"><div class="fl" style="'+side+':'+(a/mx*100)+'%;width:'+((b-a)/mx*100)+'%">'+esc(nf(perU(a),dp())+"–"+nf(perU(b),dp()))+'</div></div></div>'}).join("");
+}
+
+function cover(){
+  $("cov").innerHTML=T.map(t=>'<div><b>'+esc(t.n[L()])+'</b><span class="'+(t.r?"y":"s")+'">'+esc(tx(t.r?"live":"soon"))+'</span></div>').join("");
+}
+
+function lang(){
+  const r=document.documentElement;r.lang=st.lang;r.dir=st.lang==="ar"?"rtl":"ltr";
+  for(const el of document.querySelectorAll("[data-i]"))el.textContent=tx(el.dataset.i);
+  $("l-en").setAttribute("aria-pressed",st.lang==="en");$("l-ar").setAttribute("aria-pressed",st.lang==="ar");
+  cats();tiles();presets();cover();render();
+}
+
+$("l-en").onclick=()=>{st.lang="en";lang()};
+$("l-ar").onclick=()=>{st.lang="ar";lang()};
+$("country").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.c=b.dataset.v;render()};
+$("cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.cat=b.dataset.v;cats();tiles();render()};
+$("tiles").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.t=b.dataset.v;render()};
+$("scope").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.scope=b.dataset.v;render()};
+$("lvl").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.lvl=b.dataset.v;render()};
+$("unit").onclick=e=>{const b=e.target.closest("button");if(!b||b.dataset.v===st.unit)return;const a=+st.area||0;st.area=Math.round(b.dataset.v==="ft2"?a*FT:a/FT);st.unit=b.dataset.v;$("area").value=st.area;presets();render()};
+$("area").oninput=e=>{st.area=e.target.value;$("slide").value=st.area;render()};
+$("slide").oninput=e=>{st.area=e.target.value;$("area").value=st.area;render()};
+$("presets").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.area=b.dataset.v;$("area").value=st.area;$("slide").value=st.area;render()};
+$("area").value=st.area;
+lang();
+}
+</script>
+<script data-goatcounter="https://qsoman.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
