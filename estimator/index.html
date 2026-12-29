@@ -381,7 +381,7 @@ function cover(){
 }
 
 function lang(){
-  const r=document.documentElement;r.lang=st.lang;r.dir=st.lang==="ar"?"rtl":"ltr";
+  const r=document.documentElement;r.lang=st.lang;r.dir=st.lang==="ar"?"rtl":"ltr";document.querySelector('a[href^="../"]').setAttribute("href",st.lang==="ar"?"../":"../en/");
   for(const el of document.querySelectorAll("[data-i]"))el.textContent=tx(el.dataset.i);
   $("l-en").setAttribute("aria-pressed",st.lang==="en");$("l-ar").setAttribute("aria-pressed",st.lang==="ar");
   cats();tiles();presets();cover();render();
@@ -399,6 +399,7 @@ $("area").oninput=e=>{st.area=e.target.value;$("slide").value=st.area;render()};
 $("slide").oninput=e=>{st.area=e.target.value;$("area").value=st.area;render()};
 $("presets").onclick=e=>{const b=e.target.closest("button");if(!b)return;st.area=b.dataset.v;$("area").value=st.area;$("slide").value=st.area;render()};
 $("area").value=st.area;
+if(/[?&]lang=en\b/.test(location.search))st.lang="en";
 lang();
 }
 </script>
