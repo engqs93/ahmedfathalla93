@@ -3,626 +3,250 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>أحمد فتح الله — إدارة مشاريع البناء وحساب الكميات</title>
+<title>أحمد فتح الله، إدارة مشاريع البناء وحساب الكميات</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMzIwMzkiLz48dGV4dCB4PSIzMiIgeT0iNDQiIGZvbnQtZmFtaWx5PSJBcmlhbCxIZWx2ZXRpY2Esc2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2U5YTYzZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QUY8L3RleHQ+PC9zdmc+" />
 <meta name="description" content="إدارة مشاريع البناء في صحار وشمال الباطنة: حساب الكميات والتكلفة، ومتابعة المقاول، وفحص التنفيذ حتى استلام المبنى. م. أحمد فتح الله." />
-<link rel="alternate" hreflang="ar" href="https://engqs93.github.io/ahmedfathalla93/" />
-<link rel="alternate" hreflang="en" href="https://engqs93.github.io/ahmedfathalla93/en/" />
 <link rel="canonical" href="https://engqs93.github.io/ahmedfathalla93/" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://engqs93.github.io/ahmedfathalla93/" />
-<meta property="og:title" content="أحمد فتح الله — إدارة مشاريع البناء وحساب الكميات" />
+<meta property="og:title" content="أحمد فتح الله، إدارة مشاريع البناء وحساب الكميات" />
 <meta property="og:description" content="أتابع المقاول نيابةً عنك، من حساب الكميات حتى استلام المبنى. صحار وشمال الباطنة." />
 <meta property="og:image" content="https://engqs93.github.io/ahmedfathalla93/og-image-2.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="أحمد فتح الله — إدارة مشاريع البناء وحساب الكميات" />
+<meta property="og:image:alt" content="أحمد فتح الله، إدارة مشاريع البناء وحساب الكميات" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://engqs93.github.io/ahmedfathalla93/og-image-2.jpg" />
-<meta name="twitter:title" content="أحمد فتح الله — إدارة مشاريع البناء وحساب الكميات" />
+<meta name="twitter:title" content="أحمد فتح الله، إدارة مشاريع البناء وحساب الكميات" />
 <meta name="twitter:description" content="أتابع المقاول نيابةً عنك، من حساب الكميات حتى استلام المبنى." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/site.jpg">
+<script defer src="assets/qrcode.min.js"></script>
 <style>
-  /* ============ CONFIG-DRIVEN THEME ============ */
-  :root{
-    --bg:#132039;
-    --bg2:#1a2c4c;
-    --bg3:#223761;
-    --line:rgba(233,166,62,.18);
-    --line-soft:rgba(255,255,255,.07);
-    --gold:#e9a63e;
-    --gold-2:#f4c777;
-    --ink:#eef2f8;
-    --muted:#94a4bf;
-    --wa:#25d366;
-    --radius:18px;
-    --maxw:1080px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:"Cairo",system-ui,sans-serif;
-    background:var(--bg);
-    color:var(--ink);
-    line-height:1.65;
-    overflow-x:hidden;
-    -webkit-font-smoothing:antialiased;
-  }
-  /* faint blueprint grid, like the CV */
-  body::before{
-    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
-    background-image:
-      linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
-      linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
-    background-size:64px 64px;
-  }
-  .en{font-family:"Sora",sans-serif;direction:ltr;unicode-bidi:isolate}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;position:relative;z-index:1}
-  section{position:relative;z-index:1}
-
-  /* ============ TOP BAR ============ */
-  header{
-    position:sticky;top:0;z-index:50;
-    background:rgba(19,32,57,.82);
-    backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--line-soft);
-  }
-  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{display:flex;align-items:center;gap:12px;font-weight:900}
-  .mono{
-    width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
-    background:linear-gradient(135deg,var(--gold),#c9812a);
-    color:#132039;font-family:"Sora";font-weight:800;font-size:15px;letter-spacing:.5px;
-    box-shadow:0 6px 18px rgba(233,166,62,.28);
-  }
-  .brand small{display:block;font-size:11px;color:var(--muted);font-weight:600}
-  .bar-links{display:flex;gap:8px}
-  .ic{
-    width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
-    border:1px solid var(--line);color:var(--ink);transition:.2s;background:var(--bg2)
-  }
-  .ic:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
-  .ic svg{width:19px;height:19px}
-  @media(max-width:560px){.bar-links .ic:nth-child(n+4){display:none}}
-
-  /* ============ HERO ============ */
-  .hero{padding:56px 0 40px}
-  .hero-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:40px;align-items:center}
-  .eyebrow{
-    display:inline-flex;align-items:center;gap:9px;color:var(--gold);
-    font-weight:700;font-size:13px;letter-spacing:.5px;margin-bottom:16px
-  }
-  .eyebrow::before{content:"";width:26px;height:2px;background:var(--gold)}
-  h1{font-size:clamp(38px,7vw,68px);font-weight:900;line-height:1.05;letter-spacing:-.5px}
-  .h1-en{
-    font-family:"Sora";font-weight:800;font-size:clamp(15px,2.4vw,20px);
-    letter-spacing:6px;color:var(--muted);margin-top:6px;text-transform:uppercase
-  }
-  .role{font-size:clamp(15px,2.2vw,18px);font-weight:700;margin-top:20px}
-  .role .en{color:var(--muted);font-weight:600;font-size:.86em;display:block;margin-top:2px}
-  .tagline{
-    margin-top:18px;padding-right:16px;border-right:3px solid var(--gold);
-    color:var(--gold-2);font-weight:700;font-size:clamp(16px,2.4vw,19px)
-  }
-  .tagline .en{display:block;color:var(--muted);font-weight:500;font-style:italic;font-size:.8em;margin-top:4px}
-
-  /* CTA buttons */
-  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-  .btn{
-    display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:13px;
-    font-weight:700;font-size:15px;transition:.22s;border:1px solid transparent;white-space:nowrap
-  }
-  .btn svg{width:20px;height:20px;flex:none}
-  .btn-wa{background:var(--wa);color:#08331b}
-  .btn-wa:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(37,211,102,.32)}
-  .btn-call{background:var(--gold);color:#132039}
-  .btn-call:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(233,166,62,.34)}
-  .btn-ig{background:linear-gradient(135deg,#f9ce34,#ee2a7b 45%,#6228d7);color:#fff}
-  .btn-ig:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(221,42,123,.34)}
-  .btn-ghost{background:var(--bg2);color:var(--ink);border-color:var(--line)}
-  .btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
-
-  /* QR card — engineered "drawing frame" signature */
-  .qr-card{
-    background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);
-    padding:24px;text-align:center;position:relative
-  }
-  .qr-card::before,.qr-card::after{
-    content:"";position:absolute;width:20px;height:20px;border:2px solid var(--gold);opacity:.7
-  }
-  .qr-card::before{top:12px;right:12px;border-left:0;border-bottom:0}
-  .qr-card::after{bottom:12px;left:12px;border-right:0;border-top:0}
-  .qr-label{font-size:13px;color:var(--muted);font-weight:700;letter-spacing:.3px}
-  .qr-box{
-    width:190px;height:190px;margin:16px auto;background:#fff;border-radius:14px;
-    padding:12px;display:grid;place-items:center
-  }
-  .qr-box img,.qr-box canvas{width:100%!important;height:100%!important;border-radius:6px}
-  .qr-sub{font-size:12px;color:var(--muted);font-weight:600}
-  .qr-sub b{color:var(--gold)}
-
-  /* ============ STATS ============ */
-  .stats{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
-    padding:26px;border-radius:var(--radius);background:var(--bg2);
-    border:1px solid var(--line-soft);margin:12px 0 20px
-  }
-  .stat{text-align:center;padding:6px}
-  .stat .num{font-family:"Sora";font-weight:800;font-size:clamp(24px,4vw,34px);color:var(--gold);line-height:1}
-  .stat .cap{font-size:12.5px;color:var(--muted);font-weight:600;margin-top:8px}
-  @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
-
-  /* ============ SECTION SHELL ============ */
-  .sec{padding:52px 0}
-  .sec-head{margin-bottom:30px}
-  .sec-eyebrow{color:var(--gold);font-family:"Sora";font-weight:700;font-size:12px;letter-spacing:3px;text-transform:uppercase}
-  .sec-title{font-size:clamp(24px,4vw,34px);font-weight:900;margin-top:8px}
-  .sec-title .en{display:block;font-family:"Sora";font-weight:700;color:var(--muted);font-size:.55em;letter-spacing:1px;margin-top:4px}
-  .lead{color:var(--muted);max-width:760px;font-size:16px}
-  .lead + .lead{margin-top:14px;direction:ltr;text-align:left}
-
-  /* two-col cards */
-  .cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-  @media(max-width:760px){.cols{grid-template-columns:1fr}}
-  .card{background:var(--bg2);border:1px solid var(--line-soft);border-radius:var(--radius);padding:24px}
-  .card h3{font-size:14px;color:var(--gold);letter-spacing:2px;font-family:"Sora";font-weight:700;text-transform:uppercase;margin-bottom:16px}
-  .pills{display:flex;flex-wrap:wrap;gap:9px}
-  .pill{
-    padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg3);
-    font-size:13.5px;font-weight:600;color:var(--ink)
-  }
-  .pill .en{color:var(--muted);font-size:.85em;margin-inline-start:5px}
-
-  /* ============ TIMELINE ============ */
-  .timeline{position:relative;padding-inline-start:26px}
-  .timeline::before{content:"";position:absolute;inset-inline-start:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
-  .job{position:relative;padding-bottom:26px}
-  .job:last-child{padding-bottom:0}
-  .job::before{
-    content:"";position:absolute;inset-inline-start:-24px;top:6px;width:12px;height:12px;border-radius:50%;
-    background:var(--gold);box-shadow:0 0 0 4px rgba(233,166,62,.18)
-  }
-  .job .when{font-family:"Sora";font-size:12.5px;color:var(--gold);font-weight:600}
-  .job .title{font-size:17px;font-weight:800;margin-top:3px}
-  .job .org{color:var(--muted);font-size:13.5px;font-weight:600;margin-top:2px}
-  .job .desc{color:var(--muted);font-size:14px;margin-top:8px}
-
-  /* certs list */
-  .certs li{list-style:none;padding:12px 0;border-bottom:1px solid var(--line-soft);font-size:14.5px;color:var(--ink);display:flex;gap:12px}
-  .certs li:last-child{border:0}
-  .certs li::before{content:"◆";color:var(--gold);font-size:11px;margin-top:5px}
-
-  /* ============ CONTACT FOOTER ============ */
-  .contact{background:linear-gradient(180deg,var(--bg2),var(--bg));border-top:1px solid var(--line);padding:56px 0 30px}
-  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-  @media(max-width:760px){.contact-grid{grid-template-columns:1fr;gap:28px}}
-  .contact h2{font-size:clamp(24px,4vw,34px);font-weight:900}
-  .contact h2 .en{display:block;font-family:"Sora";color:var(--muted);font-size:.5em;letter-spacing:1px;font-weight:700;margin-top:6px}
-  .contact-rows{margin-top:22px;display:flex;flex-direction:column;gap:12px}
-  .crow{
-    display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:13px;
-    background:var(--bg);border:1px solid var(--line-soft);transition:.2s
-  }
-  .crow:hover{border-color:var(--gold);transform:translateX(-4px)}
-  .crow .cic{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:var(--bg3);color:var(--gold);flex:none}
-  .crow .cic svg{width:20px;height:20px}
-  .crow .ct{font-size:11px;color:var(--muted);font-weight:600}
-  .crow .cv{font-weight:700;font-size:15px}
-  .crow .cv.en{direction:ltr}
-  .foot{text-align:center;color:var(--muted);font-size:12.5px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line-soft)}
-  .foot .en{color:var(--muted)}
-
-  /* floating WhatsApp */
-  .fab{
-    position:fixed;inset-inline-end:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;
-    background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.42);
-    animation:pulse 2.6s infinite
-  }
-  .fab svg{width:30px;height:30px;fill:#fff}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-
-  /* reveal */
-  .rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
-  .rv.in{opacity:1;transform:none}
-
-  @media(max-width:860px){
-    .hero-grid{grid-template-columns:1fr;gap:32px}
-    .qr-card{max-width:340px;margin:0 auto}
-  }
-  @media(prefers-reduced-motion:reduce){
-    *{animation:none!important;transition:none!important}
-    .rv{opacity:1;transform:none}
-    html{scroll-behavior:auto}
-  }
-  /* ===== construction photo layers + new sections ===== */
-.hero{overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(19,32,57,.88) 18%,rgba(19,32,57,.74) 58%,rgba(19,32,57,.66)),url('hero.jpg') center/cover no-repeat,url('data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201200%20500%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23e9a63e%27%20stroke-width%3D%272%27%20stroke-linejoin%3D%27round%27%20opacity%3D%270.55%27%3E%3Cline%20x1%3D%270%27%20y1%3D%27470%27%20x2%3D%271200%27%20y2%3D%27470%27%2F%3E%3Crect%20x%3D%27120%27%20y%3D%27255%27%20width%3D%27185%27%20height%3D%27215%27%2F%3E%3Cpath%20d%3D%27M120%20300h185M120%20345h185M120%20390h185M120%20435h185%27%2F%3E%3Cpath%20d%3D%27M166%20255v215M212%20255v215M258%20255v215%27%2F%3E%3Crect%20x%3D%2796%27%20y%3D%27255%27%20width%3D%2724%27%20height%3D%27215%27%20stroke-width%3D%271.3%27%20opacity%3D%270.8%27%2F%3E%3Cpath%20d%3D%27M96%20300h24M96%20345h24M96%20390h24M96%20435h24%27%2F%3E%3Crect%20x%3D%27835%27%20y%3D%27175%27%20width%3D%27215%27%20height%3D%27295%27%2F%3E%3Cpath%20d%3D%27M835%20220h215M835%20265h215M835%20310h215M835%20355h215M835%20400h215M835%20445h215%27%2F%3E%3Cpath%20d%3D%27M889%20175v295M943%20175v295M997%20175v295%27%2F%3E%3Cpath%20d%3D%27M560%20470V115%27%2F%3E%3Cpath%20d%3D%27M360%20115h525%27%2F%3E%3Cpath%20d%3D%27M560%20115%20372%20136M560%20115%20878%20136%27%2F%3E%3Crect%20x%3D%27356%27%20y%3D%27104%27%20width%3D%2736%27%20height%3D%2724%27%2F%3E%3Cpath%20d%3D%27M560%20115%20720%20115%20720%20160%27%2F%3E%3Cpath%20d%3D%27M712%20160h18v16h-18z%27%2F%3E%3Cpath%20d%3D%27M549%20150%20571%20190M571%20150%20549%20190M549%20230%20571%20270M571%20230%20549%20270M549%20310%20571%20350M571%20310%20549%20350M549%20390%20571%20430M571%20390%20549%20430%27%2F%3E%3Cpath%20d%3D%27M470%20470l40-70h60M690%20470l-40-70%27%20stroke-width%3D%271.3%27%20opacity%3D%270.6%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E') center bottom/cover no-repeat;}
-.hero .wrap{position:relative;z-index:2}
-
-.band{position:relative;overflow:hidden;color:#fff;text-align:center;padding:66px 22px;margin:10px 0}
-.band::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(19,32,57,.84),rgba(19,32,57,.52)),url('band.jpg') center/cover no-repeat,url('data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201200%20500%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23e9a63e%27%20stroke-width%3D%272%27%20stroke-linejoin%3D%27round%27%20opacity%3D%270.55%27%3E%3Cline%20x1%3D%270%27%20y1%3D%27470%27%20x2%3D%271200%27%20y2%3D%27470%27%2F%3E%3Crect%20x%3D%27120%27%20y%3D%27255%27%20width%3D%27185%27%20height%3D%27215%27%2F%3E%3Cpath%20d%3D%27M120%20300h185M120%20345h185M120%20390h185M120%20435h185%27%2F%3E%3Cpath%20d%3D%27M166%20255v215M212%20255v215M258%20255v215%27%2F%3E%3Crect%20x%3D%2796%27%20y%3D%27255%27%20width%3D%2724%27%20height%3D%27215%27%20stroke-width%3D%271.3%27%20opacity%3D%270.8%27%2F%3E%3Cpath%20d%3D%27M96%20300h24M96%20345h24M96%20390h24M96%20435h24%27%2F%3E%3Crect%20x%3D%27835%27%20y%3D%27175%27%20width%3D%27215%27%20height%3D%27295%27%2F%3E%3Cpath%20d%3D%27M835%20220h215M835%20265h215M835%20310h215M835%20355h215M835%20400h215M835%20445h215%27%2F%3E%3Cpath%20d%3D%27M889%20175v295M943%20175v295M997%20175v295%27%2F%3E%3Cpath%20d%3D%27M560%20470V115%27%2F%3E%3Cpath%20d%3D%27M360%20115h525%27%2F%3E%3Cpath%20d%3D%27M560%20115%20372%20136M560%20115%20878%20136%27%2F%3E%3Crect%20x%3D%27356%27%20y%3D%27104%27%20width%3D%2736%27%20height%3D%2724%27%2F%3E%3Cpath%20d%3D%27M560%20115%20720%20115%20720%20160%27%2F%3E%3Cpath%20d%3D%27M712%20160h18v16h-18z%27%2F%3E%3Cpath%20d%3D%27M549%20150%20571%20190M571%20150%20549%20190M549%20230%20571%20270M571%20230%20549%20270M549%20310%20571%20350M571%20310%20549%20350M549%20390%20571%20430M571%20390%20549%20430%27%2F%3E%3Cpath%20d%3D%27M470%20470l40-70h60M690%20470l-40-70%27%20stroke-width%3D%271.3%27%20opacity%3D%270.6%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E') center/cover no-repeat;}
-.band>*{position:relative;z-index:1}
-.band .q{font-size:clamp(20px,3.3vw,30px);font-weight:900;max-width:780px;margin:0 auto;line-height:1.45}
-.band .q .en{display:block;font-family:"Sora";font-weight:600;color:var(--gold-2);font-size:.6em;letter-spacing:.5px;margin-top:12px}
-.band .dim{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:24px;color:var(--muted);font-family:"Sora";font-size:13px;font-weight:600;letter-spacing:1px}
-.band .dim b{color:var(--gold);font-size:1.15em}
-
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:4px}
-@media(max-width:720px){.tiles{grid-template-columns:repeat(2,1fr)}}
-.tile{position:relative;border-radius:14px;overflow:hidden;min-height:120px;border:1px solid var(--line);
-  display:flex;align-items:flex-end;padding:16px;background:linear-gradient(135deg,var(--bg3),var(--bg2))}
-.tile::after{content:"";position:absolute;inset:0;border-inline-start:3px solid var(--gold);opacity:.55}
-.tile .tic{position:absolute;top:13px;right:13px;color:var(--gold);opacity:.9}
-.tile .tic svg{width:26px;height:26px}
-.tile .tt{font-weight:800;font-size:15px;position:relative;z-index:1}
-.tile .tt .en{display:block;font-family:"Sora";font-weight:600;color:var(--muted);font-size:.76em;margin-top:2px}
-
-.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:4px}
-@media(max-width:900px){.svc{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.svc{grid-template-columns:1fr}}
-.scard{background:var(--bg2);border:1px solid var(--line-soft);border-radius:16px;padding:20px;transition:.2s;position:relative;overflow:hidden}
-.scard:hover{border-color:var(--gold);transform:translateY(-3px)}
-.scard .no{position:absolute;top:14px;left:16px;font-family:"Sora";font-weight:700;font-size:12px;color:var(--line);letter-spacing:1px}
-.sico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(233,166,62,.12);color:var(--gold);margin-bottom:14px}
-.sico svg{width:24px;height:24px}
-.scard h4{font-size:16px;font-weight:800;margin-bottom:3px}
-.scard .en{font-family:"Sora";color:var(--muted);font-size:11.5px;font-weight:600;letter-spacing:.3px}
-.scard p{color:var(--muted);font-size:13px;margin-top:10px;line-height:1.6}
-.scard .inc{margin-top:11px;display:flex;flex-wrap:wrap;gap:6px}
-.scard .inc span{font-size:11px;padding:4px 9px;border-radius:999px;background:var(--bg3);border:1px solid var(--line-soft);color:var(--ink)}
-
-.serve{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:center;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:6px 0 4px}
-.serve-lbl{color:var(--gold);font-weight:800;font-size:14px}
-.serve-items{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
-.serve-items span{display:flex;flex-direction:column;align-items:center;padding:10px 18px;border-radius:12px;background:var(--bg3);border:1px solid var(--line-soft);font-weight:800;font-size:15px}
-.serve-items small{font-family:"Sora";color:var(--muted);font-weight:600;font-size:11px;margin-top:2px}
-.quote{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px;margin-top:18px;text-align:center}
-.qsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:22px;text-align:right}
-@media(max-width:720px){.qsteps{grid-template-columns:1fr}}
-.qstep{display:flex;gap:12px;align-items:flex-start;padding:15px;border:1px solid var(--line-soft);border-radius:12px;background:var(--bg)}
-.qstep .qn{flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#132039;font-family:"Sora";font-weight:800;display:grid;place-items:center;font-size:14px}
-.qstep b{display:block;font-size:14px;margin-bottom:2px}
-.qstep small{color:var(--muted);font-size:12px}
-.qbtn{font-size:16px;padding:15px 28px}
-.qnote{color:var(--muted);font-size:12.5px;margin-top:14px}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
-.hname{font-weight:800;font-size:clamp(17px,2.4vw,21px);color:var(--gold-2)}
-.hname .en{color:#c9d4e6;font-weight:600;font-size:.8em;margin-inline-start:8px}
-.hero h1{font-size:clamp(36px,5.4vw,58px);line-height:1.25;margin-top:8px;text-wrap:balance}
-.hero .role{font-size:clamp(17px,2.2vw,20px);font-weight:600;margin-top:14px;max-width:560px}
-.hsv{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin-top:22px;max-width:600px}
-.hsv li{position:relative;padding-right:20px;font-weight:700;font-size:16px}
-.hsv li::before{content:"";position:absolute;right:0;top:9px;width:9px;height:9px;border-radius:2px;background:var(--gold)}
-.hls{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:18px}
-.hl{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:15px}
-.hl:hover{color:var(--gold-2)}
-.hl svg{width:19px;height:19px;color:var(--gold-2)}
-@media(max-width:560px){.hero{padding-top:34px}.hsv{grid-template-columns:1fr}.cta .btn{width:100%;justify-content:center}.hls{gap:6px 18px}}
-/* services by client */
-.crow>div:last-child{min-width:0}.crow .cv{overflow-wrap:anywhere}
-.contact-grid>*{min-width:0}
-.pm{background:var(--bg3);border-radius:var(--radius);padding:30px}
-.pm-top{display:flex;gap:26px;align-items:center;justify-content:space-between}
-.pm-for{color:var(--gold-2);font-weight:700;font-size:15px}
-.pm h3{font-size:clamp(23px,3.4vw,31px);font-weight:900;line-height:1.4;margin:4px 0 8px}
-.pm-top p:last-child{max-width:560px;color:#c9d4e6}
-.pm-st{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16)}
-.pm-st h4{color:var(--gold-2);font-size:18px;margin-bottom:8px}
-.pm ul,.sv2 ul{list-style:none}
-.pm li,.sv2 li{position:relative;padding:5px 20px 5px 0;font-size:15.5px}
-.pm li::before,.sv2 li::before{content:"";position:absolute;right:0;top:15px;width:8px;height:8px;background:var(--gold);border-radius:2px}
-.sv2{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
-.sv2 .card{display:flex;flex-direction:column}
-.sv2 .card h3{font-family:inherit;letter-spacing:0;font-size:20px;color:var(--ink);margin-bottom:10px}
-.sv2 ul{flex:1;margin-bottom:18px}
-.sv2 .btn{justify-content:center}
-@media(max-width:820px){.pm-top{flex-direction:column;align-items:stretch}.pm-top .btn{justify-content:center}.pm-st,.sv2{grid-template-columns:1fr}.pm{padding:24px 20px}}
-/* mobile header */
-@media(max-width:560px){.brand small{display:none}}
-.bar-links .lg{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:11px;border:1px solid var(--gold);color:var(--gold-2);font-weight:700;font-size:14px}.bar-links .lg:hover{background:var(--gold);color:#132039}
+:root{color-scheme:light;--gold:#f3b02f;--ink:#1c1b19;--soft:#5b5852;--conc:#dedbd4;--paper:#f6f4ef;--hot:#c8471a;--wa:#25d366;--h:64px}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--h)}
+body{font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;background:#fff;color:var(--ink);overflow-x:clip}
+h1,h2,h3,.num{font-family:"Alexandria","IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.35;text-wrap:balance}
+h2{font-size:clamp(28px,4.2vw,46px);font-weight:800}
+a{color:inherit;text-decoration:none}ul{list-style:none}img{display:block;max-width:100%}bdi,.en{direction:ltr;unicode-bidi:isolate}
+.pad{padding-inline:max(5vw,18px)}
+.en{color:var(--soft);font-size:.82em;font-weight:500}
+svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 24px;border-radius:8px;font-weight:700;border:0;font-family:inherit;font-size:17px;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.dark{background:var(--ink);color:#fff}.wa{background:var(--wa);color:#07331a}.gold{background:var(--gold);color:var(--ink)}
+/* header */
+header{position:sticky;top:0;z-index:40;height:var(--h);background:#fff;display:flex;align-items:center;gap:28px;box-shadow:0 1px 0 #0002}
+.brand{display:flex;align-items:center;gap:10px;font:800 18px "Alexandria",Tahoma,sans-serif;white-space:nowrap}
+.brand b{background:var(--gold);border-radius:6px;padding:4px 9px;direction:ltr}
+header nav{display:flex;gap:26px;margin-inline-end:auto;font-weight:600}
+header nav a{padding:10px 0;border-bottom:3px solid transparent}header nav a:hover{border-color:var(--gold)}
+header .btn{min-height:44px;font-size:15px;padding:6px 16px}
+@media(max-width:820px){header nav{display:none}header .btn{margin-inline-start:auto}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(calc(100svh - var(--h)),780px)}
+.say{background:var(--gold);padding-block:48px;padding-inline-end:5vw;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.say p.who{font-weight:700;font-size:18px}
+.say h1{font-size:clamp(36px,3.55vw,56px);font-weight:800;line-height:1.3;margin:10px 0 16px}
+.say h1 span{display:block;overflow:hidden;padding-block:.22em;margin-block:-.2em}.say h1 i{display:block;font-style:normal;animation:up .9s cubic-bezier(.2,.8,.2,1) backwards}.say h1 span+span i{animation-delay:.15s}
+@keyframes up{from{transform:translateY(150%)}}
+.say .sub{font-size:20px;max-width:30em}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.line{background:transparent;box-shadow:inset 0 0 0 2px var(--ink)}
+.cmp{position:relative;overflow:hidden;background:#cbb79a;--c:22%;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 50%}
+.cmp .pl{clip-path:inset(0 calc(100% - var(--c)) 0 0)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;direction:ltr;touch-action:pan-y}
+.cmp .bar{position:absolute;inset-block:0;left:var(--c);width:4px;margin-left:-2px;background:var(--gold);pointer-events:none}
+.cmp .bar::after{content:"";position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c1b19' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 7-5 5 5 5M15 7l5 5-5 5'/%3E%3C/svg%3E") center/28px no-repeat;box-shadow:0 4px 16px #0005}
+.cmp input:focus-visible~.bar{outline:3px solid var(--hot)}
+.cmp .cap{position:absolute;bottom:18px;background:#fff;padding:4px 14px;border-radius:6px;font-weight:600;font-size:15px;pointer-events:none}
+.cap.a{left:18px}.cap.b{right:18px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.cmp{order:-1;height:44svh;min-height:290px}.say{padding-block:28px 36px}.acts .btn{flex:1 1 100%}.say .sub{font-size:18px}}
+/* figures */
+.fig{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:#fff}
+.fig div{padding-block:26px}.fig .num{font-size:clamp(28px,4vw,50px);font-weight:800;color:var(--gold);direction:ltr;text-align:right;line-height:1.2}
+@media(max-width:820px){.fig{grid-template-columns:1fr 1fr;row-gap:22px;padding-block:26px}.fig div{padding:0}}
+/* build */
+.job{position:relative;background:linear-gradient(#f3dfc4,#faf0e1 45%,#eadcc4)}
+.job>.top{padding-block:64px 0;max-width:900px}.job>.top p{font-size:19px;margin-top:10px}
+.jr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:30px}
+.stage{position:sticky;top:var(--h);height:calc(100svh - var(--h));grid-column:2;grid-row:1;overflow:hidden}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}.stage canvas:active{cursor:grabbing}
+.crane{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.pct{position:absolute;inset-inline-start:max(3vw,18px);top:22px;background:#fff;border-radius:8px;padding:8px 16px;font-weight:600;font-size:15px;pointer-events:none}
+.pct .num{font-size:30px;font-weight:800;display:block;direction:ltr;text-align:center;font-variant-numeric:tabular-nums}
+.drag{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:15px;color:#5a4a33;pointer-events:none}
+.steps{grid-column:1;grid-row:1}
+.step{min-height:86svh;display:flex;flex-direction:column;justify-content:center}
+.step>div{transition:opacity .4s}.js .step:not(.on)>div{opacity:.35}
+.step h3{font-size:clamp(24px,2.8vw,36px);font-weight:800;margin-bottom:12px}
+.step li{padding:9px 0;border-bottom:1px solid #1c1b1926;font-size:18px;font-weight:500}
+.step .en{color:#6a5a43}
+@media(max-width:820px){.jr{display:block}.stage{height:46svh;z-index:2;margin-inline:calc(-1*max(5vw,18px));background:linear-gradient(#f8ecda,#faf0e1);box-shadow:0 8px 14px -8px #0003}.step{min-height:54svh;justify-content:center;padding-block:24px}.job>.top{padding-block:44px 18px}.pct .num{font-size:22px}.pct{top:12px;padding:4px 12px}.drag{bottom:6px;font-size:14px}}
+/* request */
+.ask{padding-block:72px;background:var(--paper)}
+.ask form{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px;margin-top:28px;align-items:start}
+fieldset{border:0;margin-bottom:26px}legend,.lb{font-weight:700;font-size:18px;margin-bottom:10px;display:block}
+.ch{display:flex;flex-wrap:wrap;gap:10px}
+.ch label{position:relative;cursor:pointer}.ch input{position:absolute;opacity:0;inset:0}
+.ch span{display:block;padding:10px 18px;min-height:46px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1.5px #1c1b1930;font-weight:600;transition:.15s}
+.ch input:checked+span{background:var(--gold);box-shadow:inset 0 0 0 2px var(--ink)}.ch input:focus-visible+span{outline:3px solid var(--hot);outline-offset:2px}
+.ch .sq span{background:#fff}
+input[type=range].r{width:100%;height:44px;accent-color:var(--hot);direction:rtl}
+.lb output{color:var(--hot)}
+input[type=text]{width:100%;min-height:50px;font:inherit;padding:8px 16px;border:1.5px solid #1c1b1940;border-radius:8px;background:#fff}
+.msg{position:sticky;top:calc(var(--h) + 20px);background:#e5ddd3 repeating-linear-gradient(45deg,#0000 0 14px,#fff3 14px 16px);border-radius:14px;padding:22px}
+.msg pre{white-space:pre-wrap;font:inherit;background:#dcf8c6;border-radius:12px 2px 12px 12px;padding:14px 18px;margin-bottom:16px;box-shadow:0 1px 2px #0002}
+.msg .btn{width:100%}.msg small{display:block;margin-top:10px;font-size:15px;color:#4d4942}
+@media(max-width:820px){.ask{padding-block:48px}.ask form{grid-template-columns:1fr;gap:8px}.msg{position:static}}
+/* wall */
+.wallsec{position:relative;padding-block:72px;background:#b7a78f url(assets/frame.jpg) center 30%/cover;overflow:hidden}
+.wallsec h2{display:inline-block;background:var(--gold);padding:8px 22px;border-radius:8px}
+.wall{display:grid;grid-template-columns:repeat(12,1fr);gap:7px;margin-top:150px}
+.wall li{grid-column:span 4;min-height:104px;padding:16px 20px;border-radius:3px;font:700 clamp(16px,1.9vw,23px)/1.4 "Alexandria",Tahoma,sans-serif;display:flex;flex-direction:column;justify-content:center;background:#c9c5bc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .28 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");box-shadow:inset 0 3px 0 #fff6,inset 0 -5px 0 #0002,0 4px 10px #0004}
+.wall li .en{color:#45413a;font-weight:500;font-size:15px;font-family:"IBM Plex Sans Arabic",sans-serif;direction:rtl}
+.wall li.h{grid-column:span 2}.wall li.h:empty{background-color:#aaa598}
+.js .wall li{transform:translateY(-420px) rotate(var(--t));opacity:0}
+.js .wall.in li{transform:none;opacity:1;transition:transform .75s cubic-bezier(.5,0,.6,1.12) var(--d),opacity .15s var(--d)}
+@media(max-width:820px){.wallsec{padding-block:44px}.wall{margin-top:90px;grid-template-columns:repeat(6,1fr)}.wall li{grid-column:span 3;min-height:88px;padding:12px}.wall li.h{display:none}}
+/* about */
+.about{padding-block:72px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}
+.about p{margin-top:16px;font-size:18px}.about h3{font-size:22px;font-weight:700;margin:30px 0 8px}
+.about li{padding:9px 0;border-bottom:1px solid #1c1b191f}
+.tools{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;justify-content:flex-end}.tools li{border:0;background:var(--conc);border-radius:6px;padding:5px 13px;font-weight:600;font-size:15px}
+.exp details{border-bottom:1px solid #1c1b1930}
+.exp summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:18px 0;align-items:baseline}
+.exp summary::-webkit-details-marker{display:none}
+.exp summary b{font:700 20px/1.5 "Alexandria",Tahoma,sans-serif}.exp summary span{font-size:16px;color:var(--soft)}.exp summary time{font-weight:700;color:var(--hot);white-space:nowrap}
+.exp summary::after{content:"+";font:700 24px/1 "Alexandria";justify-self:end}.exp [open] summary::after{content:"−"}
+.exp details p{margin:0;padding-bottom:18px;font-size:17px}
+@media(max-width:820px){.about{grid-template-columns:1fr;gap:36px;padding-block:48px}}
+/* calculator */
+.calc{min-height:580px;display:flex;align-items:flex-end;background:#8a8378 url(assets/drawings.jpg) 40% 35%/cover;background-attachment:fixed;padding-block:56px}
+.calc div{background:#fff;padding:32px 36px;border-radius:10px;max-width:520px}.calc p{margin:10px 0 22px;font-size:18px}
+@media(max-width:1024px){.calc{background-attachment:scroll}}
+@media(max-width:820px){.calc{padding-top:250px;padding-bottom:28px;min-height:0}.calc div{padding:24px}}
+/* contact */
+.end{background:var(--gold);padding-block:72px 28px}
+.end .g{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center}
+.end .rows a{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1.5px solid #1c1b1933;font-weight:600;font-size:19px;transition:padding .2s}
+.end .rows a:hover{padding-inline-start:12px}.end .rows span{overflow-wrap:anywhere}
+.end .rows{margin-top:20px;max-width:620px}
+.qr{background:#fff;border-radius:12px;padding:20px;text-align:center;font-weight:600}.qr #qr{width:210px;height:210px;margin:0 auto 10px;display:grid;place-items:center}.qr img,.qr canvas{width:100%;height:100%}
+.end footer{margin-top:44px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between}
+@media(max-width:820px){.end .g{grid-template-columns:1fr}.end{padding-block:48px 28px}.end .rows a{font-size:17px}}
+.js .rise{opacity:0;transform:translateY(34px)}.js .rise.in{opacity:1;transform:none;transition:.7s cubic-bezier(.2,.8,.2,1)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rise,.js .wall li{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-
-<!-- ============ TOP BAR ============ -->
-<header>
-  <div class="wrap bar">
-    <div class="brand">
-      <div class="mono">AF</div>
-      <div>أحمد فتح الله<small>إدارة مشاريع البناء وحساب الكميات</small></div>
-    </div>
-    <nav class="bar-links">
-      <a class="lg" href="en/" lang="en">English</a>
-      <a class="ic" id="lnk-call" aria-label="اتصال" title="اتصال">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      </a>
-      <a class="ic" id="lnk-wa" aria-label="واتساب" title="واتساب">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.12 4.51.72.31 1.27.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.05-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
-      </a>
-      <a class="ic" id="lnk-ig" aria-label="إنستجرام" title="إنستجرام">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-      </a>
-      <a class="ic" id="lnk-mail" aria-label="بريد" title="بريد">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-      </a>
-      <a class="ic" id="lnk-li" aria-label="لينكدإن" title="لينكدإن">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85V21H9z"/></svg>
-      </a>
-    </nav>
-  </div>
+<script>document.documentElement.classList.add('js')</script>
+<header class="pad">
+  <a class="brand" href="#top"><b>AF</b> أحمد فتح الله</a>
+  <nav><a href="#journey">مراحل العمل</a><a href="#request">الخدمات</a><a href="#about">الخبرة</a><a href="estimator/">حاسبة التكلفة</a></nav>
+  <a class="btn wa" id="top-wa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.12 4.51.72.31 1.27.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.05-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>واتساب</a>
 </header>
-
-<!-- ============ HERO ============ -->
+<main id="top">
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div class="rv">
-      <p class="hname">م. أحمد فتح الله <span class="en">Ahmed Fathalla</span></p>
-      <h1>أدير مشروع البناء نيابةً عنك</h1>
-      <p class="role">أتابع المقاول والتكلفة والجودة والوقت، من حساب الكميات حتى استلام المبنى.</p>
-      <ul class="hsv">
-        <li>إدارة المشاريع وتمثيل المالك</li>
-        <li>متابعة التنفيذ وفحص المراحل</li>
-        <li>حساب الكميات وتقدير التكلفة</li>
-        <li>المناقصات ومراجعة العقود</li>
-      </ul>
+  <div class="say pad">
+    <p class="who">م. أحمد فتح الله، صحار وشمال الباطنة</p>
+    <h1><span><i>أدير مشروع البناء</i></span><span><i>نيابةً عنك</i></span></h1>
+    <p class="sub">أتابع المقاول والتكلفة والجودة والوقت، من حساب الكميات حتى استلام المبنى.</p>
+    <div class="acts"><a class="btn dark" href="#request">اطلب خدمة</a><a class="btn line" href="estimator/">احسب تكلفة البناء</a></div>
+  </div>
+  <div class="cmp" id="cmp">
+    <img src="assets/site.jpg" alt="مهندسان يراجعان المخططات أمام مبنى قيد الإنشاء">
+    <img class="pl" src="assets/plan.jpg" alt="">
+    <input type="range" id="cmp-r" min="0" max="100" value="22" aria-label="قارن بين المخطط والموقع">
+    <i class="bar"></i><span class="cap a">المخطط</span><span class="cap b">الموقع</span>
+  </div>
+</section>
+<section class="fig pad" aria-label="أرقام">
+  <div><p class="num" data-n="10">+10</p>سنوات خبرة</div>
+  <div><p class="num" data-n="30">+30</p>مشروعًا نفذتها في الموقع</div>
+  <div><p class="num" data-n="2700">+2,700</p>مشروع تسعير ومناقصات</div>
+  <div><p class="num">50K–1M</p>قيمة المشروع بالريال العماني</div>
+</section>
 
-      <div class="cta">
-        <a class="btn btn-wa" data-wa="السلام عليكم م. أحمد، أرغب في خدمة إدارة المشروع.%0Aنوع المبنى: ____%0Aالموقع: ____%0Aالمساحة: ____" href="#contact">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.12 4.51.72.31 1.27.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.05-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
-          اسأل عن إدارة مشروعك
-        </a>
-        <a class="btn btn-call" id="cta-calc" href="estimator/">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h4"/></svg>
-          حاسبة تكلفة البناء
-        </a>
-      </div>
-      <div class="hls">
-        <a class="hl" id="cta-call">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          اتصال مباشر
-        </a>
-        <a class="hl" id="cta-ig">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-          إنستجرام
-        </a>
-        <a class="hl" id="cta-share" href="#">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5 8.6 10.5"/></svg>
-          <span class="lbl">مشاركة الرابط</span>
-        </a>
-      </div>
+<section class="job pad" id="journey">
+  <div class="top"><h2>انزل في الصفحة وشاهد المبنى يُبنى</h2><p>وفي كل مرحلة، ما أقوم به نيابةً عنك أمام المقاول والاستشاري.</p></div>
+  <div class="jr">
+    <div class="stage" id="stage">
+      <svg class="crane" viewBox="0 0 800 700" preserveAspectRatio="xMidYMax slice" fill="none" stroke="#a9834d" stroke-width="3"><path d="M120 700V90M150 700V90M120 90l15-50 15 50M135 40 40 100M135 40l420 60M30 100h620M30 116h620M30 100v16M650 100v16M20 116h50v34H20z"/><path stroke-width="2" d="m120 700 30-40-30-40 30-40-30-40 30-40-30-40 30-40-30-40 30-40-30-40 30-40-30-40 30-40-30-40M150 116l20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16 20-16 20 16"/><g id="hook"><path d="M-14 116h28M0 116V210M-10 210h20l-4 14a8 8 0 1 1-8 6"/></g></svg>
+      <canvas id="gl" aria-label="مجسم مبنى يتغير مع مراحل البناء"></canvas>
+      <p class="pct"><span class="num" id="pct">0%</span>من المبنى</p>
+      <p class="drag">اسحب يمينًا ويسارًا لتدوير المبنى</p>
     </div>
-
-    <div class="qr-card rv">
-      <div class="qr-label">امسح لحفظ جهة الاتصال</div>
-      <div class="qr-box" id="qr"></div>
-      <div class="qr-sub">Scan · تُحفظ مباشرة في هاتفك<br><b>@qs.oman</b></div>
+    <div class="steps">
+      <article class="step on"><div><h3>قبل التنفيذ</h3><ul><li>حساب الكميات وتقدير التكلفة <span class="en">BOQ</span></li><li>ملفات المقاولين ومقارنة العروض <span class="en">Tendering</span></li><li>مراجعة العقد قبل توقيعك</li></ul></div></article>
+      <article class="step"><div><h3>الأساسات والهيكل</h3><ul><li>زيارتان إلى ثلاث كل أسبوع بالصور</li><li>فحص كل مرحلة قبل تغطيتها <span class="en">Inspection</span></li></ul></div></article>
+      <article class="step"><div><h3>الجدران والنوافذ</h3><ul><li>مراجعة كل مستخلص قبل الدفع</li><li>متابعة البرنامج الزمني <span class="en">Programme</span></li></ul></div></article>
+      <article class="step"><div><h3>التشطيب</h3><ul><li>مراجعة أوامر التغيير وتكلفتها <span class="en">Variations</span></li><li>فحص جودة التشطيب قبل قبوله</li></ul></div></article>
+      <article class="step"><div><h3>التسليم</h3><ul><li>حصر الملاحظات ومتابعة إصلاحها <span class="en">Snag list</span></li><li>استلام الضمانات والمخططات المنفذة <span class="en">As-built</span></li><li>الحساب الختامي للمقاول</li></ul></div></article>
     </div>
   </div>
 </section>
 
-<!-- ============ STATS ============ -->
-<div class="wrap">
-  <div class="stats rv">
-    <div class="stat"><div class="num">10+</div><div class="cap">سنوات خبرة · Years</div></div>
-    <div class="stat"><div class="num">30+</div><div class="cap">مشروع تم تنفيذه · Executed</div></div>
-    <div class="stat"><div class="num">2,700+</div><div class="cap">مشروع تسعير ومناقصات · Priced</div></div>
-    <div class="stat"><div class="num en">50K–1M</div><div class="cap">نطاق القيمة (OMR)</div></div>
-  </div>
-</div>
+<section class="ask pad" id="request">
+  <h2 class="rise">جهّز طلبك وأرسله على واتساب</h2>
+  <form id="f">
+    <div>
+      <fieldset><legend>أنت</legend><div class="ch" id="who"></div></fieldset>
+      <fieldset><legend>الخدمة المطلوبة</legend><div class="ch" id="svc"></div></fieldset>
+      <fieldset><label class="lb" for="area">مساحة البناء: <output id="ao">400</output> م²</label><input class="r" type="range" id="area" min="100" max="3000" step="50" value="400"></fieldset>
+      <fieldset><label class="lb" for="loc">الموقع</label><input type="text" id="loc" placeholder="مثال: صحار" autocomplete="off"></fieldset>
+    </div>
+    <div class="msg"><pre id="pre"></pre><a class="btn wa" id="send"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.12 4.51.72.31 1.27.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.05-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>أرسل الطلب</a><small>أرسل المخططات بعد الرسالة، ويصلك عرض السعر حسب الخدمة وتفاصيل المشروع.</small></div>
+  </form>
+</section>
 
-<!-- ============ SERVICES ============ -->
-<section class="sec" id="services">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2 class="sec-title">الخدمات</h2>
-      <p class="lead">اختر ما يناسبك: إدارة مشروعك كاملًا، أو خدمة واحدة فقط.</p>
-    </div>
-    <div class="pm rv">
-      <div class="pm-top">
-        <div>
-          <p class="pm-for">لأصحاب المباني في شمال الباطنة</p>
-          <h3>إدارة مشروعك من الكميات حتى الاستلام</h3>
-          <p>أمثّلك أمام المقاول والاستشاري، وأراجع التكلفة والجودة والوقت نيابةً عنك.</p>
-        </div>
-        <a class="btn btn-call" data-wa="السلام عليكم م. أحمد، أرغب في خدمة إدارة المشروع.%0Aنوع المبنى: ____%0Aالموقع: ____%0Aالمساحة: ____" href="#contact">اسأل عن إدارة مشروعك</a>
-      </div>
-      <div class="pm-st">
-        <div><h4>قبل التنفيذ</h4><ul><li>حساب الكميات وتقدير التكلفة</li><li>ملفات المقاولين ومقارنة العروض</li><li>مراجعة العقد قبل توقيعك</li></ul></div>
-        <div><h4>أثناء التنفيذ</h4><ul><li>زيارتان إلى ثلاث كل أسبوع بالصور</li><li>فحص كل مرحلة قبل تغطيتها</li><li>مراجعة كل مستخلص قبل الدفع</li><li>متابعة البرنامج الزمني وأوامر التغيير</li></ul></div>
-        <div><h4>عند التسليم</h4><ul><li>حصر الملاحظات ومتابعة إصلاحها</li><li>استلام الضمانات والمخططات المنفذة</li><li>الحساب الختامي للمقاول</li></ul></div>
-      </div>
-    </div>
-    <div class="sv2">
-      <div class="card rv"><h3>خدمة واحدة للمالك</h3><ul><li>حساب كميات الهيكل أو التشطيب</li><li>تقدير تكلفة المبنى</li><li>مراجعة عقد المقاول وجدول الكميات</li><li>مقارنة عروض المقاولين</li></ul><a class="btn btn-ghost" data-wa="السلام عليكم م. أحمد، أنا مالك وأحتاج: ____%0Aوسأرسل المخططات في الرسالة التالية." href="#contact">اطلب خدمة</a></div>
-      <div class="card rv"><h3>للمقاولين</h3><ul><li>حصر كميات الهيكل والتشطيب</li><li>تسعير المناقصات</li><li>برنامج زمني بالمسار الحرج</li><li>مراجعة بنود العقد</li></ul><a class="btn btn-ghost" data-wa="السلام عليكم م. أحمد، أنا مقاول وأحتاج: ____%0Aوسأرسل المخططات في الرسالة التالية." href="#contact">اطلب خدمة</a></div>
-      <div class="card rv"><h3>للمكاتب الاستشارية</h3><ul><li>جداول الكميات (BOQ)</li><li>ملفات المناقصات</li><li>الموازنات التقديرية</li><li>الإشراف على التنفيذ</li></ul><a class="btn btn-ghost" data-wa="السلام عليكم م. أحمد، نحن مكتب استشاري ونحتاج: ____%0Aوسنرسل المخططات في الرسالة التالية." href="#contact">اطلب خدمة</a></div>
-    </div>
+<section class="wallsec pad">
+  <h2>القطاعات التي أخدمها</h2>
+  <ul class="wall" id="wall">
+    <li>مبانٍ حكومية<span class="en">Government</span></li><li>بنية تحتية<span class="en">منها قطار حفيت</span></li><li>مصانع ومنشآت صناعية<span class="en">Industrial</span></li>
+    <li class="h" aria-hidden="true"></li><li>فلل سكنية<span class="en">Villas</span></li><li>مبانٍ متعددة الاستخدام<span class="en">Mixed use</span></li><li class="h" aria-hidden="true"></li>
+    <li>مساجد<span class="en">Mosques</span></li><li>حدائق عامة<span class="en">Public parks</span></li><li class="x" style="background-color:var(--gold)"><a href="#request">مشروعك أنت</a></li>
+  </ul>
+</section>
+
+<section class="about pad" id="about">
+  <div class="rise">
+    <h2>أحمد فتح الله</h2>
+    <p>مهندس مدني أول ومساح كميات، بخبرة تفوق 10 سنوات في عُمان والإمارات ومصر. أجمع بين التنفيذ في الموقع وحساب الكميات وتقدير التكاليف وإعداد المناقصات، وأعمل حاليًا ضمن فريق شركة أمان الهندسية في عُمان.</p>
+    <h3>الشهادات</h3>
+    <ul><li>مهندس مصنّف في الإنشاءات والمباني، جمعية المهندسين العُمانية (سارية حتى 2027)</li><li>مهندس معتمد، نقابة المهندسين المصرية</li><li>شهادة حضور تدريب <bdi>PlanSwift</bdi> لحساب الكميات (2025)</li><li>بكالوريوس هندسة مدنية، المعهد العالي للهندسة، مدينة 6 أكتوبر</li></ul>
+    <h3>البرامج</h3>
+    <ul class="tools"><li>AutoCAD</li><li>PlanSwift</li><li>Primavera P6</li><li>Revit Structure</li><li>ETABS</li><li>Excel (Power Query)</li></ul>
+  </div>
+  <div class="exp rise">
+    <h2>الخبرة</h2>
+    <details open><summary><b>مساح كميات ومقدّر تكاليف</b><time>يوليو 2026 حتى الآن</time><span>شركة أمان الهندسية، عُمان</span></summary><p>حصر مواد الهيكل والتشطيب، وإعداد الجداول الزمنية، والإشراف على التنفيذ، ومراجعة العقود وتمثيل المالك.</p></details>
+    <details><summary><b>مساح كميات ومقدّر تكاليف</b><time>2022 – 2026</time><span>عمل حر عن بُعد مع ليوان للتطوير ومكاتب استشارية في عُمان</span></summary><p>أكثر من 2,700 مشروع تسعير ومناقصات في كل القطاعات، وإعداد ملفات المناقصات والموازنات وأبحاث السوق.</p></details>
+    <details><summary><b>مهندس موقع أول</b><time>2020 – 2023</time><span><bdi>Al-Balghoni Contracting &amp; Construction</bdi>، شناص، عُمان</span></summary><p>إدارة عمليات الموقع من الهيكل إلى التشطيب، وحسابات الكميات، والمشتريات، وحل مشكلات الموقع.</p></details>
+    <details><summary><b>مهندس موقع</b><time>2019 – 2020</time><span><bdi>Brajjeel Construction</bdi>، صحار، عُمان</span></summary><p>جداول التنفيذ، وفحوص الجودة، وتقارير التقدم، وتنسيق مقاولي الباطن.</p></details>
+    <details><summary><b>مهندس موقع</b><time>2016 – 2019</time><span><bdi>AFSTONE Contracting</bdi>، القاهرة، مصر</span></summary><p>إدارة الأنشطة اليومية، واختبارات المواد، وإدارة العمالة للأعمال الإنشائية والتشطيب.</p></details>
   </div>
 </section>
 
-<!-- ============ ABOUT ============ -->
-<section class="sec">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="sec-eyebrow">About</div>
-      <h2 class="sec-title">نبذة عن أحمد <span class="en">Profile</span></h2>
+<section class="calc pad"><div class="rise"><h2>كم يكلّف بناؤك؟</h2><p>اختر نوع المبنى والمساحة ومستوى التشطيب، ويظهر لك تقدير أولي مباشرة.</p><a class="btn gold" href="estimator/">افتح حاسبة التكلفة</a></div></section>
+
+<section class="end pad" id="contact">
+  <div class="g">
+    <div><h2>تواصل معي</h2>
+      <div class="rows"><a id="c-wa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.12 4.51.72.31 1.27.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.05-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg><span>واتساب <bdi>+968 9492 5094</bdi></span></a><a id="c-call"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>اتصال مباشر</span></a><a id="c-ig"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>إنستجرام <bdi>@qs.oman</bdi></span></a><a id="c-mail"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span><bdi>eng.ahmedfathalla93@gmail.com</bdi></span></a><a id="c-li"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85V21H9z"/></svg><span>لينكدإن</span></a><a id="cta-share" href="#"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5 8.6 10.5"/></svg><span class="lbl">مشاركة الموقع</span></a></div>
     </div>
-    <p class="lead rv">مهندس مدني أول / مساح كميات بخبرة تفوق 10 سنوات في عُمان والإمارات ومصر، يجمع بين التنفيذ الميداني ومساحة الكميات وتقدير التكاليف وإعداد المناقصات. نفّذ شخصيًا أكثر من 30 مشروعًا من الهيكل إلى التشطيب، وأعدّ حسابات الكميات والمناقصات لأكثر من 2,700 مشروع تشمل الفلل والمباني متعددة الاستخدام والمصانع والمساجد والمشاريع الحكومية والبنية التحتية (منها مشروع قطار حفيت) والحدائق العامة، بقيم تتراوح بين 50,000 و1,000,000 ريال عماني. ويعمل حاليًا ضمن فريق شركة أمان الهندسية (Aman Engineering) في عُمان، مع استمرار ثقة عدد من أكبر المكاتب الاستشارية العُمانية في إعداد ملفات مناقصاتها.</p>
-    <p class="lead en rv">Senior Civil Engineer / Quantity Surveyor with 10+ years across Oman, the UAE, and Egypt — combining hands-on site execution with quantity surveying, cost estimation, and tendering. Currently with Aman Engineering, Oman — and trusted by leading Omani consulting offices to prepare full tender files.</p>
+    <div class="qr"><div id="qr"></div>امسح لحفظ رقمي في هاتفك</div>
   </div>
+  <footer><span>© <span id="yr"></span> أحمد فتح الله</span><span>إدارة مشاريع البناء وحساب الكميات، صحار، عُمان</span></footer>
 </section>
-
-<div class="wrap"><div class="serve rv">
-  <span class="serve-lbl">نقدّم خدماتنا لـ</span>
-  <div class="serve-items">
-    <span>المكاتب الاستشارية<small>Consulting Offices</small></span>
-    <span>المقاولين<small>Contractors</small></span>
-    <span>الملّاك<small>Owners</small></span>
-  </div>
-</div></div>
-
-<!-- ============ SECTORS ============ -->
-<section class="sec" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="sec-eyebrow">Sectors</div>
-      <h2 class="sec-title">القطاعات التي أخدمها <span class="en">Sectors</span></h2>
-    </div>
-    <div class="tiles rv">
-      <div class="tile"><span class="tic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></span><div class="tt">فلل سكنية<span class="en">Villas</span></div></div>
-      <div class="tile"><span class="tic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="7" height="13" rx="1"/><rect x="12" y="3" width="9" height="18" rx="1"/><path d="M6 12h1M6 16h1M16 7h1M16 11h1M16 15h1"/></svg></span><div class="tt">مبانٍ متعددة الاستخدام<span class="en">Multi-Use</span></div></div>
-      <div class="tile"><span class="tic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V11l6 4V11l6 4V8l6 3v10z"/><path d="M7 21v-3M12 21v-3M17 21v-3"/></svg></span><div class="tt">مصانع ومنشآت صناعية<span class="en">Industrial</span></div></div>
-      <div class="tile"><span class="tic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-6a8 8 0 0 1 16 0v6"/><path d="M12 2c1.8 1.8 1.8 2.8 0 4-1.8-1.2-1.8-2.2 0-4z"/><path d="M3 21h18M6 15v6M18 15v6"/></svg></span><div class="tt">مساجد<span class="en">Mosques</span></div></div>
-      <div class="tile"><span class="tic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18L12 3 3 10z"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8"/><path d="M3 21h18"/></svg></span><div class="tt">مبانٍ حكومية<span class="en">Government</span></div></div>
-      <div class="tile"><span class="tic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14"/><path d="M8 20l-2 2M16 20l2 2"/><circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/></svg></span><div class="tt">بنية تحتية — قطار حفيت<span class="en">Infrastructure</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ IMPACT BAND ============ -->
-<div class="band rv">
-  <div class="q">من الهيكل إلى التشطيب — حصر دقيق لكل متر، ومراقبة لكل ريال
-    <span class="en">From structure to finishing — precise take-off, controlled cost</span>
-  </div>
-  <div class="dim"><span><b>10+</b> سنوات خبرة</span><span><b>2,700+</b> مشروع</span><span>عُمان · الإمارات · مصر</span></div>
-</div>
-
-
-
-<!-- ============ EXPERIENCE + CERTS ============ -->
-<section class="sec" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="sec-eyebrow">Career & Credentials</div>
-      <h2 class="sec-title">الخبرة والشهادات <span class="en">Experience & Certifications</span></h2>
-    </div>
-    <div class="cols">
-      <div class="card rv">
-        <h3>Experience — الخبرة</h3>
-        <div class="timeline">
-          <div class="job">
-            <div class="when en">Jul 2026 — Present</div>
-            <div class="title">Quantity Surveyor & Cost Estimator</div>
-            <div class="org">شركة أمان الهندسية · Aman Engineering — Oman</div>
-            <div class="desc">حصر مواد الهيكل والتشطيب · إعداد الجداول الزمنية · الإشراف على التنفيذ · مراجعة العقود وتمثيل المالك.</div>
-          </div>
-          <div class="job">
-            <div class="when en">2022 — 2026</div>
-            <div class="title">Quantity Surveyor & Cost Estimator</div>
-            <div class="org">Freelance · Oman (Remote) — Liwan for Development & Oman consulting offices</div>
-            <div class="desc">2,700+ مشروع تسعير ومناقصات في كل القطاعات · إعداد ملفات المناقصات والموازنات وأبحاث السوق.</div>
-          </div>
-          <div class="job">
-            <div class="when en">Feb 2020 — Feb 2023</div>
-            <div class="title">Senior Site Engineer</div>
-            <div class="org">Al-Balghoni Contracting & Construction · Shinas, Oman</div>
-            <div class="desc">إدارة عمليات الموقع من الهيكل للتشطيب · حسابات كميات · مشتريات · حلّ مشاكل موقعية.</div>
-          </div>
-          <div class="job">
-            <div class="when en">Jun 2019 — Feb 2020</div>
-            <div class="title">Site Engineer</div>
-            <div class="org">Brajjeel Construction · Sohar, Oman</div>
-            <div class="desc">جداول تنفيذ · فحوص جودة · تقارير تقدّم · تنسيق مقاولي الباطن.</div>
-          </div>
-          <div class="job">
-            <div class="when en">Jul 2016 — Jun 2019</div>
-            <div class="title">Site Engineer</div>
-            <div class="org">AFSTONE Contracting · Cairo, Egypt</div>
-            <div class="desc">إدارة الأنشطة اليومية · اختبارات مواد · إدارة العمالة للأعمال الإنشائية والتشطيب.</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="card rv">
-        <h3>Certifications — الشهادات</h3>
-        <ul class="certs">
-          <li>مهندس مصنّف (Associate) — إنشاءات ومبانٍ · جمعية المهندسين العُمانية (سارية حتى 2027)</li>
-          <li>مهندس معتمد — نقابة المهندسين المصرية</li>
-          <li>PlanSwift — شهادة حضور تدريب برنامج حساب الكميات (2025)</li>
-          <li>بكالوريوس هندسة مدنية — المعهد العالي للهندسة، مدينة 6 أكتوبر</li>
-        </ul>
-        <h3 style="margin-top:22px">Software — البرامج</h3>
-        <div class="pills">
-          <span class="pill">AutoCAD</span><span class="pill">PlanSwift</span>
-          <span class="pill">Primavera P6</span><span class="pill">Revit Structure</span>
-          <span class="pill">ETABS</span><span class="pill">Excel (Power Query)</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PRICING / QUOTE ============ -->
-<section class="sec" id="pricing" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="sec-eyebrow">Pricing</div>
-      <h2 class="sec-title">الأسعار وطلب عرض سعر <span class="en">Pricing &amp; Quote</span></h2>
-    </div>
-    <p class="lead rv">التسعير يعتمد على نوع الخدمة المطلوبة وحجم المشروع. أرسل لي المخططات واشرح المطلوب، ويصلك عرض السعر في أسرع وقت.</p>
-    <div class="quote rv">
-      <div class="qsteps">
-        <div class="qstep"><span class="qn">1</span><div><b>راسلني على واتساب</b><small>تواصل مباشر وسريع</small></div></div>
-        <div class="qstep"><span class="qn">2</span><div><b>أرسل المخططات واشرح المطلوب</b><small>الخرائط + نوع الخدمة</small></div></div>
-        <div class="qstep"><span class="qn">3</span><div><b>يصلك السعر في أسرع وقت</b><small>عرض سعر واضح للخدمة</small></div></div>
-      </div>
-      <a class="btn btn-wa qbtn" id="cta-quote"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.12 4.51.72.31 1.27.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.05-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>اطلب عرض سعر على واتساب</a>
-      <div class="qnote">الأسعار تُحدَّد حسب الخدمة المطلوبة وتفاصيل كل مشروع.</div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CONTACT ============ -->
-<section class="contact" id="contact">
-  <div class="wrap contact-grid">
-    <div class="rv">
-      <h2>لنبنِ شيئًا دقيقًا معًا <span class="en">Let's Build Something Precise</span></h2>
-      <div class="contact-rows">
-        <a class="crow" id="c-call">
-          <span class="cic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-          <span><span class="ct">هاتف · Phone</span><br><span class="cv en">+968 9492 5094</span></span>
-        </a>
-        <a class="crow" id="c-wa">
-          <span class="cic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.12 4.51.72.31 1.27.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg></span>
-          <span><span class="ct">واتساب · WhatsApp</span><br><span class="cv en">+968 9492 5094</span></span>
-        </a>
-        <a class="crow" id="c-ig">
-          <span class="cic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
-          <span><span class="ct">إنستجرام · Instagram</span><br><span class="cv en">@qs.oman</span></span>
-        </a>
-        <a class="crow" id="c-mail">
-          <span class="cic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
-          <span><span class="ct">بريد · Email</span><br><span class="cv en">eng.ahmedfathalla93@gmail.com</span></span>
-        </a>
-        <a class="crow" id="c-li">
-          <span class="cic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85V21H9z"/></svg></span>
-          <span><span class="ct">لينكدإن · LinkedIn</span><br><span class="cv en">ahmed-fathalla</span></span>
-        </a>
-      </div>
-    </div>
-
-    <div class="qr-card rv" style="max-width:320px;margin-inline:auto">
-      <div class="qr-label">امسح للتواصل السريع</div>
-      <div class="qr-box" id="qr2"></div>
-      <div class="qr-sub">عُمان · الإمارات · مصر<br><b>Oman · UAE · Egypt</b></div>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="foot">© <span id="yr"></span> أحمد فتح الله · Ahmed Fathalla — <span class="en">Project Management & Quantity Surveying, Sohar · Oman</span></div>
-  </div>
-</section>
-
-<!-- floating whatsapp -->
-<a class="fab" id="fab" aria-label="تواصل عبر واتساب">
-  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.12 4.51.72.31 1.27.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.05-1.32A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
-</a>
+</main>
 
 <script>
-/* ================= EDIT YOUR DETAILS HERE — عدّل بياناتك من هنا ================= */
 const CONFIG = {
   phoneDisplay : "+968 9492 5094",
   phoneDial    : "+96894925094",     // رقم الاتصال بصيغة دولية بدون مسافات
@@ -640,74 +264,57 @@ const CONFIG = {
 };
 /* ============================================================================== */
 
-const waLink = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.waMessage)}`;
-const igLink = `https://instagram.com/${CONFIG.instagram}`;
-const liLink = `https://linkedin.com/in/${CONFIG.linkedin}`;
+{
+const $=id=>document.getElementById(id),wa=t=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+for(const i of['top-wa','c-wa'])$(i).href=wa(CONFIG.waMessage);
+$('c-call').href='tel:'+CONFIG.phoneDial;$('c-ig').href='https://instagram.com/'+CONFIG.instagram;$('c-mail').href='mailto:'+CONFIG.email;$('c-li').href='https://linkedin.com/in/'+CONFIG.linkedin;
+$('yr').textContent=new Date().getFullYear();
 
-const set = (id, href) => { const el = document.getElementById(id); if (el) el.href = href; };
-set('lnk-call', 'tel:'+CONFIG.phoneDial); set('cta-call','tel:'+CONFIG.phoneDial); set('c-call','tel:'+CONFIG.phoneDial);
-set('lnk-wa', waLink); set('cta-wa', waLink); set('c-wa', waLink); set('fab', waLink); set('cta-quote', waLink);
-set('lnk-ig', igLink); set('cta-ig', igLink); set('c-ig', igLink);
-set('lnk-mail','mailto:'+CONFIG.email); set('c-mail','mailto:'+CONFIG.email);
-set('lnk-li', liLink); set('c-li', liLink);
-document.querySelectorAll('[data-wa]').forEach(a=>{a.href=`https://wa.me/${CONFIG.whatsapp}?text=`+encodeURIComponent(decodeURIComponent(a.dataset.wa));});
-document.getElementById('yr').textContent = new Date().getFullYear();
+/* المخطط والموقع: يبدأ رسمًا ثم ينكشف الموقع، وبعدها يسحب الزائر الخط */
+const cmp=$('cmp'),rg=$('cmp-r');let touched=false;
+const setC=v=>cmp.style.setProperty('--c',v+'%');
+rg.addEventListener('pointerdown',()=>touched=true);rg.oninput=()=>{touched=true;setC(rg.value)};
+if(!still){setC(100);let t0;const run=t=>{t0??=t;if(touched)return;const k=cl((t-t0-500)/1900),e=1-Math.pow(1-k,3),v=100-78*e;setC(v);rg.value=v;if(k<1)requestAnimationFrame(run)};requestAnimationFrame(run)}
 
-/* ===== QR = vCard (مسح = حفظ جهة الاتصال مباشرة) =====
-   لو حابب الـ QR يفتح رابط الموقع بدل حفظ جهة الاتصال،
-   غيّر قيمة qrData إلى رابط موقعك، مثال:
-   const qrData = "https://your-domain.com";
-*/
-const vcard =
-`BEGIN:VCARD
-VERSION:3.0
-N:Fathalla;Ahmed;;;
-FN:${CONFIG.name}
-TITLE:${CONFIG.title}
-TEL;TYPE=CELL:${CONFIG.phoneDial}
-EMAIL:${CONFIG.email}
-URL:${CONFIG.site}
-URL:${igLink}
-ADR;TYPE=WORK:;;${CONFIG.city};;;;${CONFIG.country}
-END:VCARD`;
-// اختيار محتوى الـ QR حسب qrMode في الأعلى
-const qrData = (CONFIG.qrMode === "site") ? CONFIG.site : vcard;
+/* الظهور عند الوصول */
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){io.unobserve(e.target);e.target.classList.add('in');const n=+e.target.dataset.n;if(n&&!still){const s=performance.now(),f=t=>{const k=cl((t-s)/1400);e.target.textContent='+'+Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('en');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}}},{threshold:.25});
+[...$('wall').children].forEach((l,i,a)=>{l.style.setProperty('--d',(a.length-1-i)*.11+'s');l.style.setProperty('--t',(i%2?5:-5)+'deg')});
+document.querySelectorAll('.rise,.num[data-n],.wall').forEach(e=>io.observe(e));
 
-function makeQR(elId){
-  new QRCode(document.getElementById(elId), {
-    text: qrData, width: 300, height: 300,
-    colorDark: "#132039", colorLight: "#ffffff",
-    correctLevel: QRCode.CorrectLevel.M
-  });
+/* تجهيز الطلب */
+const S={'مالك':['إدارة المشروع كاملًا','حساب كميات الهيكل أو التشطيب','تقدير تكلفة المبنى','مراجعة عقد المقاول وجدول الكميات','مقارنة عروض المقاولين'],'مقاول':['حصر كميات الهيكل والتشطيب','تسعير مناقصة','برنامج زمني بالمسار الحرج','مراجعة بنود العقد'],'مكتب استشاري':['جداول كميات BOQ','ملف مناقصة','موازنة تقديرية','الإشراف على التنفيذ']};
+let who='مالك',pick=new Set([S['مالك'][0]]);
+const chips=(box,type,list,on)=>{box.textContent='';list.forEach((t,i)=>{const l=document.createElement('label'),n=document.createElement('input'),s=document.createElement('span');n.type=type;n.name=box.id;n.id=box.id+i;n.value=t;n.checked=on(t);s.textContent=t;l.append(n,s);box.append(l)})};
+const msg=()=>{$('ao').textContent=(+$('area').value).toLocaleString('en');const L=$('loc').value.trim();const m=`السلام عليكم م. أحمد\n${who==='مكتب استشاري'?'نحن مكتب استشاري ونحتاج':'أنا '+who+' وأحتاج'}: ${[...pick].join('، ')||'____'}\nالمساحة: ${$('ao').textContent} م²\nالموقع: ${L||'____'}`;$('pre').textContent=m;$('send').href=wa(m)};
+chips($('who'),'radio',Object.keys(S),t=>t===who);chips($('svc'),'checkbox',S[who],t=>pick.has(t));msg();
+$('who').onchange=e=>{who=e.target.value;pick=new Set([S[who][0]]);chips($('svc'),'checkbox',S[who],t=>pick.has(t));msg()};
+$('svc').onchange=e=>{pick[e.target.checked?'add':'delete'](e.target.value);msg()};
+$('area').oninput=$('loc').oninput=msg;$('f').onsubmit=e=>e.preventDefault();
+
+/* المبنى */
+const stage=$('stage'),cv=$('gl'),steps=[...document.querySelectorAll('.step')],KEY=[0,3.99,5.99,7.99,9];
+let P=0,turn=0,vis=false,ready=false,loading=false,down=null,last=0,spin=0;
+const target=()=>{const mid=innerWidth>820?innerHeight*.55:innerHeight*.74;let a=0;steps.forEach((s,i)=>{if(s.getBoundingClientRect().top<=mid)a=i});const r=steps[a].getBoundingClientRect(),k=cl((mid-r.top)/r.height);steps.forEach((s,i)=>s.classList.toggle('on',i===a));return a?KEY[a-1]+(KEY[a]-KEY[a-1])*cl(k*1.8):0};
+const add=src=>new Promise((y,n)=>{const s=document.createElement('script');s.src=src;s.onload=y;s.onerror=n;document.head.append(s)});
+const load=async()=>{if(loading)return;loading=true;try{await add('assets/three.min.js');await add('assets/building.js');ready=true;requestAnimationFrame(tick)}catch(e){stage.style.display='none'}};
+const tick=t=>{if(!vis||!ready){last=0;return}const dt=last?Math.min(.05,(t-last)/1000):0;last=t;
+ const g=target();P+=(g-P)*(still?1:1-Math.exp(-dt*5));if(!down&&!still)spin+=dt*.09;
+ const d=Math.min(devicePixelRatio||1,innerWidth>820?1.6:2),w=Math.round(cv.clientWidth*d),h=Math.round(cv.clientHeight*d),as=w/h,ang=.62*Math.sin(-.9+spin)+turn;
+ if(w&&h)build(Array.from({length:9},(_,i)=>cl(P-i)),ang,{w,h,dist:Math.max(60,84/as),look:4.6,up:20,ghost:cl(1-P/3),gp:1,line:0x3a2c17,tint:1,glow:cl(P-8.2)});
+ $('pct').textContent=Math.round(P/9*100)+'%';$('hook').setAttribute('transform',`translate(${240+340*(P/9)+(still?0:12*Math.sin(t/900))} 0)`);
+ requestAnimationFrame(tick)};
+new IntersectionObserver(e=>{if(e[0].isIntersecting)load()},{rootMargin:'1200px'}).observe($('journey'));
+new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!vis){vis=true;requestAnimationFrame(tick)}vis=v}).observe(stage);
+cv.onpointerdown=e=>{down=e.clientX;cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(down!==null){turn-=(e.clientX-down)*.008;down=e.clientX}};cv.onpointerup=cv.onpointercancel=()=>down=null;
+
+/* مشاركة الموقع */
+$('cta-share').onclick=async e=>{e.preventDefault();const l=e.currentTarget.querySelector('.lbl');try{if(navigator.share)await navigator.share({title:document.title,url:CONFIG.site});else{await navigator.clipboard.writeText(CONFIG.site);l.textContent='تم نسخ الرابط';setTimeout(()=>l.textContent='مشاركة الموقع',2000)}}catch(_){}};
+
+/* رمز حفظ جهة الاتصال */
+addEventListener('load',()=>{const v=`BEGIN:VCARD\nVERSION:3.0\nN:Fathalla;Ahmed;;;\nFN:${CONFIG.name}\nTITLE:${CONFIG.title}\nTEL;TYPE=CELL:${CONFIG.phoneDial}\nEMAIL:${CONFIG.email}\nURL:${CONFIG.site}\nURL:https://instagram.com/${CONFIG.instagram}\nADR;TYPE=WORK:;;${CONFIG.city};;;;${CONFIG.country}\nEND:VCARD`;
+ try{new QRCode($('qr'),{text:CONFIG.qrMode==='site'?CONFIG.site:v,width:300,height:300,colorDark:'#1c1b19',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M})}catch(e){document.querySelector('.qr').style.display='none'}});
 }
-try{ makeQR('qr'); makeQR('qr2'); }catch(e){
-  ['qr','qr2'].forEach(function(id){var b=document.getElementById(id);if(b&&!b.children.length){b.innerHTML='<a href="'+CONFIG.site+'" style="color:#132039;font:600 12px sans-serif;text-decoration:none">افتح الموقع</a>';}});
-}
-
-/* مشاركة / نسخ الرابط */
-(function(){
-  var btn=document.getElementById('cta-share'); if(!btn) return;
-  var lbl=btn.querySelector('.lbl'); var original=lbl?lbl.textContent:'';
-  function flash(t){ if(!lbl) return; lbl.textContent=t; setTimeout(function(){lbl.textContent=original;},2000); }
-  btn.addEventListener('click', async function(e){
-    e.preventDefault();
-    var url=CONFIG.site;
-    try{
-      if(navigator.share){ await navigator.share({title:'أحمد فتح الله — إدارة مشاريع البناء', text:'إدارة مشاريع البناء وحساب الكميات — صحار وشمال الباطنة', url:url}); }
-      else { await navigator.clipboard.writeText(url); flash('تم نسخ الرابط ✓'); }
-    }catch(err){ try{ await navigator.clipboard.writeText(url); flash('تم نسخ الرابط ✓'); }catch(_){} }
-  });
-})();
-
-/* reveal on scroll */
-function revealAll(){ document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); }); }
-try{
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
-    document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
-  } else { revealAll(); }
-}catch(e){ revealAll(); }
-setTimeout(revealAll, 2500);
 </script>
 <script data-goatcounter="https://qsoman.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
